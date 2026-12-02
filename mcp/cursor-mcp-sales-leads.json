@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "deepmine-sales-leads": {
+      "url": "https://mcp.apify.com/?tools=fetch-actor-details,call-actor,get-dataset-items,deepmine/google-maps-scraper,deepmine/google-maps-extractor,deepmine/google-maps-business-leads,deepmine/google-maps-email-extractor,deepmine/google-maps-no-website-leads,deepmine/google-maps-place-details-scraper,deepmine/google-maps-instagram-leads,deepmine/google-maps-photos-scraper,deepmine/google-reviews-scraper,deepmine/google-maps-reviews-scraper,deepmine/google-maps-reviews-by-keyword,deepmine/google-maps-negative-reviews,deepmine/linkedin-jobs-search,deepmine/linkedin-people-search,deepmine/linkedin-profile-scraper,deepmine/linkedin-company-scraper,deepmine/linkedin-hiring-leads,deepmine/linkedin-post-scraper,deepmine/linkedin-profile-posts,deepmine/linkedin-company-posts,deepmine/linkedin-profile-posts-monitor,deepmine/linkedin-ad-library,deepmine/google-search-scraper,deepmine/google-news-scraper-rust,deepmine/rag-web-browser,deepmine/website-content-crawler,deepmine/website-contact-scraper,deepmine/b2b-leads-finder"
+    }
+  }
+}

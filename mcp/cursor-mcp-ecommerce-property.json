@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "deepmine-ecommerce-property": {
+      "url": "https://mcp.apify.com/?tools=fetch-actor-details,call-actor,get-dataset-items,deepmine/amazon-scraper,deepmine/amazon-search-scraper,deepmine/amazon-asin-scraper,deepmine/amazon-best-sellers-scraper,deepmine/amazon-best-sellers-rank-tracker,deepmine/amazon-seller-contacts-scraper,deepmine/zillow-scraper,deepmine/zillow-rentals-scraper,deepmine/zillow-property-details-scraper,deepmine/airbnb-scraper,deepmine/airbnb-listing-scraper,deepmine/airbnb-reviews-scraper,deepmine/booking-hotels-rust,deepmine/booking-hotel-prices,deepmine/booking-reviews-rust,deepmine/tripadvisor-scraper-rust,deepmine/tripadvisor-attraction-reviews,deepmine/google-hotels-scraper,deepmine/agoda-reviews-rust,deepmine/tripcom-reviews-rust,deepmine/zoover-reviews-rust"
+    }
+  }
+}

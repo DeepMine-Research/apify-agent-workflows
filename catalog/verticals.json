@@ -1,0 +1,1741 @@
+{
+  "schema_version": 1,
+  "mcp": {
+    "remote_url": "https://mcp.apify.com/",
+    "desktop_package": "@apify/actors-mcp-server@0.23.0",
+    "desktop_package_source": "https://github.com/DeepMine-Research/youtube-workflows/blob/main/mcp/claude_desktop_config.json",
+    "groups": {
+      "marketing-growth": [
+        "meta-ads",
+        "tiktok",
+        "instagram",
+        "reddit",
+        "youtube"
+      ],
+      "sales-leads": [
+        "google-maps",
+        "linkedin",
+        "serp-rag"
+      ],
+      "ecommerce-property": [
+        "amazon-ecommerce",
+        "real-estate-travel"
+      ]
+    }
+  },
+  "verticals": [
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "repo_url": "https://github.com/DeepMine-Research/reddit-workflows",
+      "branch": "main",
+      "flagship_actors": [
+        "deepmine/reddit-scraper",
+        "deepmine/reddit-brand-monitor"
+      ],
+      "actors": [
+        {
+          "slug": "deepmine/reddit-scraper",
+          "name": "Reddit Scraper",
+          "store_url": "https://apify.com/deepmine/reddit-scraper"
+        },
+        {
+          "slug": "deepmine/reddit-posts-scraper",
+          "name": "Reddit Posts Scraper",
+          "store_url": "https://apify.com/deepmine/reddit-posts-scraper"
+        },
+        {
+          "slug": "deepmine/reddit-comments-scraper",
+          "name": "Reddit Comments Scraper",
+          "store_url": "https://apify.com/deepmine/reddit-comments-scraper"
+        },
+        {
+          "slug": "deepmine/subreddit-scraper",
+          "name": "Subreddit Scraper",
+          "store_url": "https://apify.com/deepmine/subreddit-scraper"
+        },
+        {
+          "slug": "deepmine/reddit-search-scraper",
+          "name": "Reddit Search Scraper",
+          "store_url": "https://apify.com/deepmine/reddit-search-scraper"
+        },
+        {
+          "slug": "deepmine/reddit-user-scraper",
+          "name": "Reddit User Scraper",
+          "store_url": "https://apify.com/deepmine/reddit-user-scraper"
+        },
+        {
+          "slug": "deepmine/reddit-api",
+          "name": "Reddit API",
+          "store_url": "https://apify.com/deepmine/reddit-api"
+        },
+        {
+          "slug": "deepmine/reddit-subreddit-finder",
+          "name": "Reddit Subreddit Finder",
+          "store_url": "https://apify.com/deepmine/reddit-subreddit-finder"
+        },
+        {
+          "slug": "deepmine/subreddit-trend-finder",
+          "name": "Reddit Trends Finder",
+          "store_url": "https://apify.com/deepmine/subreddit-trend-finder"
+        },
+        {
+          "slug": "deepmine/reddit-mentions-scraper",
+          "name": "Reddit Mentions Scraper",
+          "store_url": "https://apify.com/deepmine/reddit-mentions-scraper"
+        },
+        {
+          "slug": "deepmine/reddit-lead-gen-scraper",
+          "name": "Reddit Lead Generation Scraper",
+          "store_url": "https://apify.com/deepmine/reddit-lead-gen-scraper"
+        },
+        {
+          "slug": "deepmine/reddit-brand-monitor",
+          "name": "Reddit Brand Monitor",
+          "store_url": "https://apify.com/deepmine/reddit-brand-monitor"
+        },
+        {
+          "slug": "deepmine/reddit-sentiment-tracker",
+          "name": "Reddit Sentiment Tracker",
+          "store_url": "https://apify.com/deepmine/reddit-sentiment-tracker"
+        }
+      ],
+      "mcp": {
+        "source_url": "https://github.com/DeepMine-Research/reddit-workflows/blob/main/mcp/cursor_mcp.json",
+        "tools": [
+          "fetch-actor-details",
+          "call-actor",
+          "get-dataset-items",
+          "deepmine/reddit-scraper",
+          "deepmine/reddit-posts-scraper",
+          "deepmine/reddit-comments-scraper",
+          "deepmine/subreddit-scraper",
+          "deepmine/reddit-search-scraper",
+          "deepmine/reddit-user-scraper",
+          "deepmine/reddit-api",
+          "deepmine/reddit-subreddit-finder",
+          "deepmine/subreddit-trend-finder",
+          "deepmine/reddit-mentions-scraper",
+          "deepmine/reddit-lead-gen-scraper",
+          "deepmine/reddit-brand-monitor",
+          "deepmine/reddit-sentiment-tracker"
+        ]
+      },
+      "skill_url": null,
+      "n8n": {
+        "guide_url": "https://github.com/DeepMine-Research/reddit-workflows/blob/main/README.md",
+        "templates": [
+          {
+            "name": "Reddit Brand Alerts to Slack",
+            "path": "n8n/reddit-brand-alerts-slack.json",
+            "url": "https://github.com/DeepMine-Research/reddit-workflows/blob/main/n8n/reddit-brand-alerts-slack.json"
+          },
+          {
+            "name": "Reddit Brand Monitor to Google Sheets and CRM",
+            "path": "n8n/reddit-brand-monitor-google-sheets-crm.json",
+            "url": "https://github.com/DeepMine-Research/reddit-workflows/blob/main/n8n/reddit-brand-monitor-google-sheets-crm.json"
+          },
+          {
+            "name": "Reddit Lead Alerts to Slack and Notion",
+            "path": "n8n/reddit-lead-alerts-slack-notion.json",
+            "url": "https://github.com/DeepMine-Research/reddit-workflows/blob/main/n8n/reddit-lead-alerts-slack-notion.json"
+          },
+          {
+            "name": "Reddit Lead Finder to Google Sheets",
+            "path": "n8n/reddit-lead-finder-sheets.json",
+            "url": "https://github.com/DeepMine-Research/reddit-workflows/blob/main/n8n/reddit-lead-finder-sheets.json"
+          },
+          {
+            "name": "Daily Subreddit Trends Digest",
+            "path": "n8n/subreddit-trends-digest.json",
+            "url": "https://github.com/DeepMine-Research/reddit-workflows/blob/main/n8n/subreddit-trends-digest.json"
+          }
+        ]
+      },
+      "converters": {
+        "python_url": "https://github.com/DeepMine-Research/reddit-workflows/blob/main/migrations/convert_input.py",
+        "node_url": "https://github.com/DeepMine-Research/reddit-workflows/blob/main/migrations/convert_input.mjs"
+      },
+      "migrations": [
+        {
+          "vendor": "Trudax",
+          "source": "trudax/reddit-scraper-lite",
+          "profile": "trudax",
+          "target": "deepmine/reddit-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/reddit-workflows/blob/main/migrations/from-trudax.md"
+        },
+        {
+          "vendor": "Automation Lab",
+          "source": "automation-lab/reddit-scraper",
+          "profile": "automation-lab",
+          "target": "deepmine/reddit-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/reddit-workflows/blob/main/migrations/from-automation-lab.md"
+        },
+        {
+          "vendor": "Harshmaur",
+          "source": "harshmaur/reddit-scraper",
+          "profile": "harshmaur",
+          "target": "deepmine/reddit-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/reddit-workflows/blob/main/migrations/from-harshmaur.md"
+        },
+        {
+          "vendor": "Harshmaur",
+          "source": "harshmaur/reddit-scraper-pro",
+          "profile": "harshmaur",
+          "target": "deepmine/reddit-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/reddit-workflows/blob/main/migrations/from-harshmaur.md"
+        },
+        {
+          "vendor": "Fatihtahta",
+          "source": "fatihtahta/reddit-scraper-search-fast",
+          "profile": "fatihtahta",
+          "target": "deepmine/reddit-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/reddit-workflows/blob/main/migrations/from-fatihtahta.md"
+        },
+        {
+          "vendor": "Clearpath",
+          "source": "clearpath/reddit-search-scraper",
+          "profile": "clearpath",
+          "target": "deepmine/reddit-search-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/reddit-workflows/blob/main/migrations/from-clearpath.md"
+        },
+        {
+          "vendor": "Clearpath",
+          "source": "clearpath/reddit-post-comments-bulk-scraper",
+          "profile": "clearpath-bulk",
+          "target": "deepmine/reddit-comments-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/reddit-workflows/blob/main/migrations/from-clearpath.md"
+        }
+      ],
+      "routes": [
+        {
+          "task": "Search threads by topic or subreddit",
+          "actor": "deepmine/reddit-scraper"
+        },
+        {
+          "task": "Track brand mentions",
+          "actor": "deepmine/reddit-brand-monitor"
+        },
+        {
+          "task": "Find public buying or recommendation requests",
+          "actor": "deepmine/reddit-lead-gen-scraper"
+        }
+      ]
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "repo_url": "https://github.com/DeepMine-Research/youtube-workflows",
+      "branch": "main",
+      "flagship_actors": [
+        "deepmine/youtube-scraper",
+        "deepmine/youtube-transcript-scraper"
+      ],
+      "actors": [
+        {
+          "slug": "deepmine/youtube-scraper",
+          "name": "YouTube Scraper",
+          "store_url": "https://apify.com/deepmine/youtube-scraper"
+        },
+        {
+          "slug": "deepmine/youtube-audio-downloader",
+          "name": "YouTube Audio Downloader",
+          "store_url": "https://apify.com/deepmine/youtube-audio-downloader"
+        },
+        {
+          "slug": "deepmine/youtube-captions-api",
+          "name": "YouTube Captions API",
+          "store_url": "https://apify.com/deepmine/youtube-captions-api"
+        },
+        {
+          "slug": "deepmine/youtube-channel-email-scraper",
+          "name": "YouTube Channel Email Scraper",
+          "store_url": "https://apify.com/deepmine/youtube-channel-email-scraper"
+        },
+        {
+          "slug": "deepmine/youtube-channel-scraper",
+          "name": "YouTube Channel Scraper",
+          "store_url": "https://apify.com/deepmine/youtube-channel-scraper"
+        },
+        {
+          "slug": "deepmine/youtube-channel-search-scraper",
+          "name": "YouTube Channel Search Scraper",
+          "store_url": "https://apify.com/deepmine/youtube-channel-search-scraper"
+        },
+        {
+          "slug": "deepmine/youtube-comments-scraper",
+          "name": "YouTube Comments Scraper",
+          "store_url": "https://apify.com/deepmine/youtube-comments-scraper"
+        },
+        {
+          "slug": "deepmine/youtube-playlist-scraper",
+          "name": "YouTube Playlist Scraper",
+          "store_url": "https://apify.com/deepmine/youtube-playlist-scraper"
+        },
+        {
+          "slug": "deepmine/youtube-search-scraper",
+          "name": "YouTube Search Scraper",
+          "store_url": "https://apify.com/deepmine/youtube-search-scraper"
+        },
+        {
+          "slug": "deepmine/youtube-shorts-downloader",
+          "name": "YouTube Shorts Downloader",
+          "store_url": "https://apify.com/deepmine/youtube-shorts-downloader"
+        },
+        {
+          "slug": "deepmine/youtube-shorts-scraper",
+          "name": "YouTube Shorts Scraper",
+          "store_url": "https://apify.com/deepmine/youtube-shorts-scraper"
+        },
+        {
+          "slug": "deepmine/youtube-similar-channels",
+          "name": "YouTube Similar Channels Finder",
+          "store_url": "https://apify.com/deepmine/youtube-similar-channels"
+        },
+        {
+          "slug": "deepmine/youtube-subtitles-downloader",
+          "name": "YouTube Subtitles Downloader",
+          "store_url": "https://apify.com/deepmine/youtube-subtitles-downloader"
+        },
+        {
+          "slug": "deepmine/youtube-to-text",
+          "name": "YouTube to Text",
+          "store_url": "https://apify.com/deepmine/youtube-to-text"
+        },
+        {
+          "slug": "deepmine/youtube-transcript-scraper",
+          "name": "YouTube Transcript API",
+          "store_url": "https://apify.com/deepmine/youtube-transcript-scraper"
+        },
+        {
+          "slug": "deepmine/youtube-video-details-scraper",
+          "name": "YouTube Video Details Scraper",
+          "store_url": "https://apify.com/deepmine/youtube-video-details-scraper"
+        },
+        {
+          "slug": "deepmine/youtube-video-downloader",
+          "name": "YouTube Video Downloader",
+          "store_url": "https://apify.com/deepmine/youtube-video-downloader"
+        }
+      ],
+      "mcp": {
+        "source_url": "https://github.com/DeepMine-Research/youtube-workflows/blob/main/mcp/cursor_mcp.json",
+        "tools": [
+          "fetch-actor-details",
+          "call-actor",
+          "get-actor-run",
+          "get-dataset-items",
+          "deepmine/youtube-audio-downloader",
+          "deepmine/youtube-captions-api",
+          "deepmine/youtube-channel-email-scraper",
+          "deepmine/youtube-channel-scraper",
+          "deepmine/youtube-channel-search-scraper",
+          "deepmine/youtube-comments-scraper",
+          "deepmine/youtube-playlist-scraper",
+          "deepmine/youtube-scraper",
+          "deepmine/youtube-search-scraper",
+          "deepmine/youtube-shorts-downloader",
+          "deepmine/youtube-shorts-scraper",
+          "deepmine/youtube-similar-channels",
+          "deepmine/youtube-subtitles-downloader",
+          "deepmine/youtube-to-text",
+          "deepmine/youtube-transcript-scraper",
+          "deepmine/youtube-video-details-scraper",
+          "deepmine/youtube-video-downloader"
+        ]
+      },
+      "skill_url": "https://github.com/DeepMine-Research/youtube-workflows/blob/main/.claude/skills/preternix-youtube/SKILL.md",
+      "n8n": {
+        "guide_url": "https://github.com/DeepMine-Research/youtube-workflows/blob/main/n8n/README.md",
+        "templates": [
+          {
+            "name": "YouTube Channel Monitor to RAG and Slack",
+            "path": "n8n/youtube-channel-monitor.json",
+            "url": "https://github.com/DeepMine-Research/youtube-workflows/blob/main/n8n/youtube-channel-monitor.json"
+          },
+          {
+            "name": "YouTube Comment Sentiment Pipeline",
+            "path": "n8n/youtube-comment-sentiment.json",
+            "url": "https://github.com/DeepMine-Research/youtube-workflows/blob/main/n8n/youtube-comment-sentiment.json"
+          },
+          {
+            "name": "YouTube Transcript Summarizer with Cited Timestamps",
+            "path": "n8n/youtube-transcript-summarizer.json",
+            "url": "https://github.com/DeepMine-Research/youtube-workflows/blob/main/n8n/youtube-transcript-summarizer.json"
+          }
+        ]
+      },
+      "converters": null,
+      "migrations": [],
+      "routes": [
+        {
+          "task": "Find public videos by keyword",
+          "actor": "deepmine/youtube-search-scraper"
+        },
+        {
+          "task": "Get timestamped transcripts for known videos",
+          "actor": "deepmine/youtube-transcript-scraper"
+        },
+        {
+          "task": "Read comments and replies",
+          "actor": "deepmine/youtube-comments-scraper"
+        }
+      ]
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "repo_url": "https://github.com/DeepMine-Research/tiktok-workflows",
+      "branch": "main",
+      "flagship_actors": [
+        "deepmine/tiktok-search-api",
+        "deepmine/tiktok-scraper"
+      ],
+      "actors": [
+        {
+          "slug": "deepmine/tiktok-search-api",
+          "name": "TikTok Search API",
+          "store_url": "https://apify.com/deepmine/tiktok-search-api/input-schema"
+        },
+        {
+          "slug": "deepmine/tiktok-scraper",
+          "name": "TikTok Scraper",
+          "store_url": "https://apify.com/deepmine/tiktok-scraper/input-schema"
+        },
+        {
+          "slug": "deepmine/tiktok-profile-videos",
+          "name": "TikTok Profile Videos",
+          "store_url": "https://apify.com/deepmine/tiktok-profile-videos/input-schema"
+        },
+        {
+          "slug": "deepmine/tiktok-hashtag-videos",
+          "name": "TikTok Hashtag Videos",
+          "store_url": "https://apify.com/deepmine/tiktok-hashtag-videos/input-schema"
+        },
+        {
+          "slug": "deepmine/tiktok-comments-scraper",
+          "name": "TikTok Comments Scraper",
+          "store_url": "https://apify.com/deepmine/tiktok-comments-scraper/input-schema"
+        },
+        {
+          "slug": "deepmine/tiktok-video-details",
+          "name": "TikTok Video Details",
+          "store_url": "https://apify.com/deepmine/tiktok-video-details/input-schema"
+        },
+        {
+          "slug": "deepmine/tiktok-transcripts",
+          "name": "TikTok Transcripts",
+          "store_url": "https://apify.com/deepmine/tiktok-transcripts/input-schema"
+        },
+        {
+          "slug": "deepmine/tiktok-subtitles",
+          "name": "TikTok Subtitles",
+          "store_url": "https://apify.com/deepmine/tiktok-subtitles/input-schema"
+        },
+        {
+          "slug": "deepmine/tiktok-video-downloader",
+          "name": "TikTok Video Downloader",
+          "store_url": "https://apify.com/deepmine/tiktok-video-downloader/input-schema"
+        },
+        {
+          "slug": "deepmine/tiktok-sound-videos",
+          "name": "TikTok Sound Videos",
+          "store_url": "https://apify.com/deepmine/tiktok-sound-videos/input-schema"
+        },
+        {
+          "slug": "deepmine/tiktok-user-search",
+          "name": "TikTok User Search",
+          "store_url": "https://apify.com/deepmine/tiktok-user-search/input-schema"
+        },
+        {
+          "slug": "deepmine/tiktok-influencer-search",
+          "name": "TikTok Influencer Search",
+          "store_url": "https://apify.com/deepmine/tiktok-influencer-search/input-schema"
+        },
+        {
+          "slug": "deepmine/tiktok-followers-scraper",
+          "name": "TikTok Followers Scraper",
+          "store_url": "https://apify.com/deepmine/tiktok-followers-scraper/input-schema"
+        },
+        {
+          "slug": "deepmine/tiktok-reposts-scraper",
+          "name": "TikTok Reposts Scraper",
+          "store_url": "https://apify.com/deepmine/tiktok-reposts-scraper/input-schema"
+        },
+        {
+          "slug": "deepmine/tiktok-video-search",
+          "name": "TikTok Video Search",
+          "store_url": "https://apify.com/deepmine/tiktok-video-search/input-schema"
+        },
+        {
+          "slug": "deepmine/tiktok-email-scraper",
+          "name": "TikTok Email Scraper",
+          "store_url": "https://apify.com/deepmine/tiktok-email-scraper/input-schema"
+        },
+        {
+          "slug": "deepmine/tiktok-api",
+          "name": "TikTok API",
+          "store_url": "https://apify.com/deepmine/tiktok-api"
+        }
+      ],
+      "mcp": {
+        "source_url": "https://github.com/DeepMine-Research/tiktok-workflows/blob/main/mcp/server.json",
+        "tools": [
+          "fetch-actor-details",
+          "get-dataset-items",
+          "deepmine/tiktok-search-api",
+          "deepmine/tiktok-scraper",
+          "deepmine/tiktok-profile-videos",
+          "deepmine/tiktok-hashtag-videos",
+          "deepmine/tiktok-comments-scraper",
+          "deepmine/tiktok-video-details",
+          "deepmine/tiktok-transcripts",
+          "deepmine/tiktok-subtitles",
+          "deepmine/tiktok-video-downloader"
+        ]
+      },
+      "skill_url": "https://github.com/DeepMine-Research/tiktok-workflows/blob/main/.claude/skills/preternix-tiktok/SKILL.md",
+      "n8n": {
+        "guide_url": "https://github.com/DeepMine-Research/tiktok-workflows/blob/main/README.md",
+        "templates": [
+          {
+            "name": "TikTok Creator Tracker to Notion",
+            "path": "n8n/tiktok-creator-tracker-notion.json",
+            "url": "https://github.com/DeepMine-Research/tiktok-workflows/blob/main/n8n/tiktok-creator-tracker-notion.json"
+          },
+          {
+            "name": "TikTok Trend Alerts to Slack and Google Sheets",
+            "path": "n8n/tiktok-trend-alerts-slack-sheets.json",
+            "url": "https://github.com/DeepMine-Research/tiktok-workflows/blob/main/n8n/tiktok-trend-alerts-slack-sheets.json"
+          }
+        ]
+      },
+      "converters": {
+        "python_url": "https://github.com/DeepMine-Research/tiktok-workflows/blob/main/migrations/convert_input.py",
+        "node_url": "https://github.com/DeepMine-Research/tiktok-workflows/blob/main/migrations/convert_input.mjs"
+      },
+      "migrations": [
+        {
+          "vendor": "Clockworks",
+          "source": "clockworks/tiktok-scraper",
+          "profile": "clockworks",
+          "target": "deepmine/tiktok-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/tiktok-workflows/blob/main/migrations/from-clockworks.md#mixed-input-tiktok-scraper"
+        },
+        {
+          "vendor": "Clockworks",
+          "source": "clockworks/free-tiktok-scraper",
+          "profile": "clockworks",
+          "target": "deepmine/tiktok-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/tiktok-workflows/blob/main/migrations/from-clockworks.md#mixed-input-tiktok-scraper"
+        },
+        {
+          "vendor": "Clockworks",
+          "source": "clockworks/tiktok-scraper",
+          "profile": "clockworks-search",
+          "target": "deepmine/tiktok-search-api",
+          "guide_url": "https://github.com/DeepMine-Research/tiktok-workflows/blob/main/migrations/from-clockworks.md#keyword-video-search-search-api"
+        },
+        {
+          "vendor": "Clockworks",
+          "source": "clockworks/tiktok-profile-scraper",
+          "profile": "clockworks-profile",
+          "target": "deepmine/tiktok-profile-videos",
+          "guide_url": "https://github.com/DeepMine-Research/tiktok-workflows/blob/main/migrations/from-clockworks.md#creator-feeds-profile-videos"
+        },
+        {
+          "vendor": "Clockworks",
+          "source": "clockworks/tiktok-hashtag-scraper",
+          "profile": "clockworks-hashtag",
+          "target": "deepmine/tiktok-hashtag-videos",
+          "guide_url": "https://github.com/DeepMine-Research/tiktok-workflows/blob/main/migrations/from-clockworks.md#hashtag-feeds-hashtag-videos"
+        },
+        {
+          "vendor": "Clockworks",
+          "source": "clockworks/tiktok-video-scraper",
+          "profile": "clockworks-video",
+          "target": "deepmine/tiktok-video-details",
+          "guide_url": "https://github.com/DeepMine-Research/tiktok-workflows/blob/main/migrations/from-clockworks.md#video-lookup-video-details"
+        },
+        {
+          "vendor": "Clockworks",
+          "source": "clockworks/tiktok-comments-scraper",
+          "profile": "clockworks-comments",
+          "target": "deepmine/tiktok-comments-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/tiktok-workflows/blob/main/migrations/from-clockworks.md#comments-and-replies-comments-scraper"
+        },
+        {
+          "vendor": "Apidojo",
+          "source": "apidojo/tiktok-scraper",
+          "profile": "apidojo",
+          "target": "deepmine/tiktok-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/tiktok-workflows/blob/main/migrations/from-apidojo.md#mixed-input-tiktok-scraper"
+        },
+        {
+          "vendor": "Apidojo",
+          "source": "apidojo/tiktok-scraper",
+          "profile": "apidojo-search",
+          "target": "deepmine/tiktok-search-api",
+          "guide_url": "https://github.com/DeepMine-Research/tiktok-workflows/blob/main/migrations/from-apidojo.md#keyword-searches-search-api"
+        },
+        {
+          "vendor": "Apidojo",
+          "source": "apidojo/tiktok-profile-scraper",
+          "profile": "apidojo-profile",
+          "target": "deepmine/tiktok-profile-videos",
+          "guide_url": "https://github.com/DeepMine-Research/tiktok-workflows/blob/main/migrations/from-apidojo.md#creator-feeds-profile-videos"
+        },
+        {
+          "vendor": "Apidojo",
+          "source": "apidojo/tiktok-comments-scraper",
+          "profile": "apidojo-comments",
+          "target": "deepmine/tiktok-comments-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/tiktok-workflows/blob/main/migrations/from-apidojo.md#comments-comments-scraper"
+        }
+      ],
+      "routes": [
+        {
+          "task": "Find public videos by keyword or hashtag",
+          "actor": "deepmine/tiktok-search-api"
+        },
+        {
+          "task": "Track posts from known creators",
+          "actor": "deepmine/tiktok-profile-videos"
+        },
+        {
+          "task": "Get native captions when available",
+          "actor": "deepmine/tiktok-transcripts"
+        }
+      ]
+    },
+    {
+      "id": "meta-ads",
+      "name": "Meta Ads",
+      "repo_url": "https://github.com/DeepMine-Research/meta-ads-workflows",
+      "branch": "main",
+      "flagship_actors": [
+        "deepmine/meta-ad-library",
+        "deepmine/meta-ad-spy"
+      ],
+      "actors": [
+        {
+          "slug": "deepmine/meta-ad-library",
+          "name": "meta-ad-library",
+          "store_url": "https://apify.com/deepmine/meta-ad-library/input-schema"
+        },
+        {
+          "slug": "deepmine/meta-ad-monitor",
+          "name": "meta-ad-monitor",
+          "store_url": "https://apify.com/deepmine/meta-ad-monitor/input-schema"
+        },
+        {
+          "slug": "deepmine/meta-ad-spy",
+          "name": "meta-ad-spy",
+          "store_url": "https://apify.com/deepmine/meta-ad-spy/input-schema"
+        },
+        {
+          "slug": "deepmine/facebook-ad-leads",
+          "name": "facebook-ad-leads",
+          "store_url": "https://apify.com/deepmine/facebook-ad-leads/input-schema"
+        },
+        {
+          "slug": "deepmine/facebook-ads-monitor",
+          "name": "facebook-ads-monitor",
+          "store_url": "https://apify.com/deepmine/facebook-ads-monitor/input-schema"
+        },
+        {
+          "slug": "deepmine/facebook-video-ads",
+          "name": "facebook-video-ads",
+          "store_url": "https://apify.com/deepmine/facebook-video-ads/input-schema"
+        },
+        {
+          "slug": "deepmine/instagram-ads-scraper",
+          "name": "instagram-ads-scraper",
+          "store_url": "https://apify.com/deepmine/instagram-ads-scraper/input-schema"
+        },
+        {
+          "slug": "deepmine/meta-ad-saturation-tracker",
+          "name": "meta-ad-saturation-tracker",
+          "store_url": "https://apify.com/deepmine/meta-ad-saturation-tracker/input-schema"
+        },
+        {
+          "slug": "deepmine/meta-brand-mention-monitor",
+          "name": "meta-brand-mention-monitor",
+          "store_url": "https://apify.com/deepmine/meta-brand-mention-monitor/input-schema"
+        }
+      ],
+      "mcp": {
+        "source_url": "https://github.com/DeepMine-Research/meta-ads-workflows/blob/main/mcp/server.json",
+        "tools": [
+          "fetch-actor-details",
+          "get-dataset-items",
+          "deepmine/meta-ad-library",
+          "deepmine/meta-ad-monitor",
+          "deepmine/meta-ad-spy",
+          "deepmine/facebook-ad-leads",
+          "deepmine/facebook-ads-monitor",
+          "deepmine/facebook-video-ads",
+          "deepmine/instagram-ads-scraper",
+          "deepmine/meta-ad-saturation-tracker",
+          "deepmine/meta-brand-mention-monitor"
+        ]
+      },
+      "skill_url": "https://github.com/DeepMine-Research/meta-ads-workflows/blob/main/.claude/skills/preternix-meta-ads/SKILL.md",
+      "n8n": {
+        "guide_url": "https://github.com/DeepMine-Research/meta-ads-workflows/blob/main/n8n/README.md",
+        "templates": [
+          {
+            "name": "Meta Ads Advertisers to Google Sheets and CRM",
+            "path": "n8n/meta-ads-advertiser-leads-sheets.json",
+            "url": "https://github.com/DeepMine-Research/meta-ads-workflows/blob/main/n8n/meta-ads-advertiser-leads-sheets.json"
+          },
+          {
+            "name": "Meta Ads Creative Watch to Slack and Notion",
+            "path": "n8n/meta-ads-competitor-spy-slack-notion.json",
+            "url": "https://github.com/DeepMine-Research/meta-ads-workflows/blob/main/n8n/meta-ads-competitor-spy-slack-notion.json"
+          }
+        ]
+      },
+      "converters": {
+        "python_url": "https://github.com/DeepMine-Research/meta-ads-workflows/blob/main/migrations/convert_input.py",
+        "node_url": "https://github.com/DeepMine-Research/meta-ads-workflows/blob/main/migrations/convert_input.mjs"
+      },
+      "migrations": [
+        {
+          "vendor": "Apify Official",
+          "source": "apify/facebook-ads-scraper",
+          "profile": "apify-facebook-ads",
+          "target": "deepmine/meta-ad-library",
+          "guide_url": "https://github.com/DeepMine-Research/meta-ads-workflows/blob/main/migrations/from-apify-facebook-ads.md"
+        },
+        {
+          "vendor": "Curious Coder",
+          "source": "curious_coder/facebook-ads-library-scraper",
+          "profile": "curious-coder-ads",
+          "target": "deepmine/meta-ad-library",
+          "guide_url": "https://github.com/DeepMine-Research/meta-ads-workflows/blob/main/migrations/from-curious-coder-ads.md"
+        }
+      ],
+      "routes": [
+        {
+          "task": "Search the Ad Library by keyword or advertiser",
+          "actor": "deepmine/meta-ad-library"
+        },
+        {
+          "task": "Compare competitor creatives and variants",
+          "actor": "deepmine/meta-ad-spy"
+        },
+        {
+          "task": "Track changes for known advertisers",
+          "actor": "deepmine/meta-ad-monitor"
+        }
+      ]
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn",
+      "repo_url": "https://github.com/DeepMine-Research/linkedin-workflows",
+      "branch": "main",
+      "flagship_actors": [
+        "deepmine/linkedin-jobs-search",
+        "deepmine/linkedin-people-search"
+      ],
+      "actors": [
+        {
+          "slug": "deepmine/linkedin-jobs-search",
+          "name": "Jobs Search",
+          "store_url": "https://apify.com/deepmine/linkedin-jobs-search/input-schema"
+        },
+        {
+          "slug": "deepmine/new-linkedin-jobs",
+          "name": "New LinkedIn Jobs",
+          "store_url": "https://apify.com/deepmine/new-linkedin-jobs/input-schema"
+        },
+        {
+          "slug": "deepmine/linkedin-company-jobs-scraper",
+          "name": "Company Jobs Scraper",
+          "store_url": "https://apify.com/deepmine/linkedin-company-jobs-scraper/input-schema"
+        },
+        {
+          "slug": "deepmine/linkedin-job-details-scraper",
+          "name": "Job Details Scraper",
+          "store_url": "https://apify.com/deepmine/linkedin-job-details-scraper/input-schema"
+        },
+        {
+          "slug": "deepmine/linkedin-hiring-leads",
+          "name": "Hiring Leads",
+          "store_url": "https://apify.com/deepmine/linkedin-hiring-leads/input-schema"
+        },
+        {
+          "slug": "deepmine/linkedin-people-search",
+          "name": "People Search",
+          "store_url": "https://apify.com/deepmine/linkedin-people-search/input-schema"
+        },
+        {
+          "slug": "deepmine/linkedin-profile-scraper",
+          "name": "Profile Scraper",
+          "store_url": "https://apify.com/deepmine/linkedin-profile-scraper/input-schema"
+        },
+        {
+          "slug": "deepmine/linkedin-profile-finder",
+          "name": "Profile Finder",
+          "store_url": "https://apify.com/deepmine/linkedin-profile-finder/input-schema"
+        },
+        {
+          "slug": "deepmine/linkedin-profile-search-by-name",
+          "name": "Profile Search by Name",
+          "store_url": "https://apify.com/deepmine/linkedin-profile-search-by-name/input-schema"
+        },
+        {
+          "slug": "deepmine/linkedin-company-scraper",
+          "name": "Company Scraper",
+          "store_url": "https://apify.com/deepmine/linkedin-company-scraper/input-schema"
+        },
+        {
+          "slug": "deepmine/linkedin-company-search",
+          "name": "Company Search",
+          "store_url": "https://apify.com/deepmine/linkedin-company-search/input-schema"
+        },
+        {
+          "slug": "deepmine/linkedin-company-pages",
+          "name": "Company Pages",
+          "store_url": "https://apify.com/deepmine/linkedin-company-pages/input-schema"
+        },
+        {
+          "slug": "deepmine/linkedin-company-employees",
+          "name": "Company Employees",
+          "store_url": "https://apify.com/deepmine/linkedin-company-employees/input-schema"
+        },
+        {
+          "slug": "deepmine/company-data-enrichment",
+          "name": "Company Data Enrichment",
+          "store_url": "https://apify.com/deepmine/company-data-enrichment/input-schema"
+        },
+        {
+          "slug": "deepmine/linkedin-post-scraper",
+          "name": "Post Scraper",
+          "store_url": "https://apify.com/deepmine/linkedin-post-scraper/input-schema"
+        },
+        {
+          "slug": "deepmine/linkedin-profile-posts",
+          "name": "Profile Posts",
+          "store_url": "https://apify.com/deepmine/linkedin-profile-posts/input-schema"
+        },
+        {
+          "slug": "deepmine/linkedin-profile-posts-monitor",
+          "name": "Profile Posts Monitor",
+          "store_url": "https://apify.com/deepmine/linkedin-profile-posts-monitor/input-schema"
+        },
+        {
+          "slug": "deepmine/linkedin-company-posts",
+          "name": "Company Posts",
+          "store_url": "https://apify.com/deepmine/linkedin-company-posts/input-schema"
+        },
+        {
+          "slug": "deepmine/linkedin-ad-library",
+          "name": "Ad Library",
+          "store_url": "https://apify.com/deepmine/linkedin-ad-library/input-schema"
+        }
+      ],
+      "mcp": {
+        "source_url": "https://github.com/DeepMine-Research/linkedin-workflows/blob/main/mcp/server.json",
+        "tools": [
+          "fetch-actor-details",
+          "call-actor",
+          "get-dataset-items",
+          "deepmine/linkedin-jobs-search",
+          "deepmine/linkedin-people-search",
+          "deepmine/linkedin-profile-scraper",
+          "deepmine/linkedin-company-scraper",
+          "deepmine/linkedin-hiring-leads",
+          "deepmine/linkedin-post-scraper",
+          "deepmine/linkedin-profile-posts",
+          "deepmine/linkedin-company-posts",
+          "deepmine/linkedin-profile-posts-monitor",
+          "deepmine/linkedin-ad-library"
+        ]
+      },
+      "skill_url": "https://github.com/DeepMine-Research/linkedin-workflows/blob/main/.claude/skills/preternix-linkedin/SKILL.md",
+      "n8n": {
+        "guide_url": "https://github.com/DeepMine-Research/linkedin-workflows/blob/main/README.md",
+        "templates": [
+          {
+            "name": "LinkedIn hiring leads to Sheets and CRM",
+            "path": "n8n/linkedin-hiring-leads-sheets-crm.json",
+            "url": "https://github.com/DeepMine-Research/linkedin-workflows/blob/main/n8n/linkedin-hiring-leads-sheets-crm.json"
+          },
+          {
+            "name": "LinkedIn thought leader monitor to Slack and Notion",
+            "path": "n8n/linkedin-thought-leader-monitor-slack.json",
+            "url": "https://github.com/DeepMine-Research/linkedin-workflows/blob/main/n8n/linkedin-thought-leader-monitor-slack.json"
+          }
+        ]
+      },
+      "converters": {
+        "python_url": "https://github.com/DeepMine-Research/linkedin-workflows/blob/main/migrations/convert_input.py",
+        "node_url": "https://github.com/DeepMine-Research/linkedin-workflows/blob/main/migrations/convert_input.mjs"
+      },
+      "migrations": [
+        {
+          "vendor": "HarvestAPI",
+          "source": "harvestapi/linkedin-profile-scraper",
+          "profile": "harvestapi/linkedin-profile-scraper",
+          "target": "deepmine/linkedin-profile-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/linkedin-workflows/blob/main/migrations/from-harvestapi.md#profile-details"
+        },
+        {
+          "vendor": "HarvestAPI",
+          "source": "harvestapi/linkedin-company",
+          "profile": "harvestapi/linkedin-company",
+          "target": "deepmine/linkedin-company-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/linkedin-workflows/blob/main/migrations/from-harvestapi.md#company-details"
+        },
+        {
+          "vendor": "HarvestAPI",
+          "source": "harvestapi/linkedin-profile-posts",
+          "profile": "harvestapi/linkedin-profile-posts",
+          "target": "deepmine/linkedin-profile-posts",
+          "guide_url": "https://github.com/DeepMine-Research/linkedin-workflows/blob/main/migrations/from-harvestapi.md#profile-posts"
+        },
+        {
+          "vendor": "Curious Coder",
+          "source": "curious_coder/linkedin-jobs-scraper",
+          "profile": "curious_coder/linkedin-jobs-scraper",
+          "target": "deepmine/linkedin-jobs-search",
+          "guide_url": "https://github.com/DeepMine-Research/linkedin-workflows/blob/main/migrations/from-curious-coder-jobs.md"
+        }
+      ],
+      "routes": [
+        {
+          "task": "Find public jobs by title and location",
+          "actor": "deepmine/linkedin-jobs-search"
+        },
+        {
+          "task": "Find companies with multiple open roles",
+          "actor": "deepmine/linkedin-hiring-leads"
+        },
+        {
+          "task": "Find public profiles by role or employer",
+          "actor": "deepmine/linkedin-people-search"
+        },
+        {
+          "task": "Track new public posts from known profiles",
+          "actor": "deepmine/linkedin-profile-posts-monitor"
+        }
+      ]
+    },
+    {
+      "id": "google-maps",
+      "name": "Google Maps",
+      "repo_url": "https://github.com/DeepMine-Research/google-maps-workflows",
+      "branch": "main",
+      "flagship_actors": [
+        "deepmine/google-maps-scraper",
+        "deepmine/google-reviews-scraper"
+      ],
+      "actors": [
+        {
+          "slug": "deepmine/google-maps-scraper",
+          "name": "Google Maps Scraper",
+          "store_url": "https://apify.com/deepmine/google-maps-scraper/input-schema"
+        },
+        {
+          "slug": "deepmine/google-maps-extractor",
+          "name": "Google Maps Extractor",
+          "store_url": "https://apify.com/deepmine/google-maps-extractor/input-schema"
+        },
+        {
+          "slug": "deepmine/google-maps-business-leads",
+          "name": "Google Maps Business Leads",
+          "store_url": "https://apify.com/deepmine/google-maps-business-leads/input-schema"
+        },
+        {
+          "slug": "deepmine/google-maps-email-extractor",
+          "name": "Google Maps Email Extractor",
+          "store_url": "https://apify.com/deepmine/google-maps-email-extractor/input-schema"
+        },
+        {
+          "slug": "deepmine/google-maps-no-website-leads",
+          "name": "Google Maps No-Website Leads",
+          "store_url": "https://apify.com/deepmine/google-maps-no-website-leads/input-schema"
+        },
+        {
+          "slug": "deepmine/google-maps-place-details-scraper",
+          "name": "Google Maps Place Details Scraper",
+          "store_url": "https://apify.com/deepmine/google-maps-place-details-scraper/input-schema"
+        },
+        {
+          "slug": "deepmine/google-maps-instagram-leads",
+          "name": "Google Maps Instagram Leads",
+          "store_url": "https://apify.com/deepmine/google-maps-instagram-leads/input-schema"
+        },
+        {
+          "slug": "deepmine/google-maps-photos-scraper",
+          "name": "Google Maps Photos Scraper",
+          "store_url": "https://apify.com/deepmine/google-maps-photos-scraper/input-schema"
+        },
+        {
+          "slug": "deepmine/google-reviews-scraper",
+          "name": "Google Reviews Scraper",
+          "store_url": "https://apify.com/deepmine/google-reviews-scraper/input-schema"
+        },
+        {
+          "slug": "deepmine/google-maps-reviews-scraper",
+          "name": "Google Maps Reviews Scraper",
+          "store_url": "https://apify.com/deepmine/google-maps-reviews-scraper/input-schema"
+        },
+        {
+          "slug": "deepmine/google-maps-reviews-by-keyword",
+          "name": "Google Maps Reviews by Keyword",
+          "store_url": "https://apify.com/deepmine/google-maps-reviews-by-keyword/input-schema"
+        },
+        {
+          "slug": "deepmine/google-maps-negative-reviews",
+          "name": "Google Maps Negative Reviews",
+          "store_url": "https://apify.com/deepmine/google-maps-negative-reviews/input-schema"
+        },
+        {
+          "slug": "deepmine/google-maps",
+          "name": "Google Maps",
+          "store_url": "https://apify.com/deepmine/google-maps/input-schema"
+        },
+        {
+          "slug": "deepmine/google-maps-crawler",
+          "name": "Google Maps Crawler",
+          "store_url": "https://apify.com/deepmine/google-maps-crawler/input-schema"
+        },
+        {
+          "slug": "deepmine/google-places-api",
+          "name": "Google Places API",
+          "store_url": "https://apify.com/deepmine/google-places-api/input-schema"
+        },
+        {
+          "slug": "deepmine/maps-scraper",
+          "name": "Maps Scraper",
+          "store_url": "https://apify.com/deepmine/maps-scraper/input-schema"
+        },
+        {
+          "slug": "deepmine/google-maps-contact-details-scraper",
+          "name": "Contact Details Scraper",
+          "store_url": "https://apify.com/deepmine/google-maps-contact-details-scraper/input-schema"
+        }
+      ],
+      "mcp": {
+        "source_url": "https://github.com/DeepMine-Research/google-maps-workflows/blob/main/mcp/server.json",
+        "tools": [
+          "fetch-actor-details",
+          "call-actor",
+          "get-dataset-items",
+          "deepmine/google-maps-scraper",
+          "deepmine/google-maps-extractor",
+          "deepmine/google-maps-business-leads",
+          "deepmine/google-maps-email-extractor",
+          "deepmine/google-maps-no-website-leads",
+          "deepmine/google-maps-place-details-scraper",
+          "deepmine/google-maps-instagram-leads",
+          "deepmine/google-maps-photos-scraper",
+          "deepmine/google-reviews-scraper",
+          "deepmine/google-maps-reviews-scraper",
+          "deepmine/google-maps-reviews-by-keyword",
+          "deepmine/google-maps-negative-reviews"
+        ]
+      },
+      "skill_url": "https://github.com/DeepMine-Research/google-maps-workflows/blob/main/.claude/skills/preternix-google-maps/SKILL.md",
+      "n8n": {
+        "guide_url": "https://github.com/DeepMine-Research/google-maps-workflows/blob/main/README.md",
+        "templates": [
+          {
+            "name": "Google Maps Local Leads to Sheets and CRM",
+            "path": "n8n/google-maps-local-leads-sheets-crm.json",
+            "url": "https://github.com/DeepMine-Research/google-maps-workflows/blob/main/n8n/google-maps-local-leads-sheets-crm.json"
+          },
+          {
+            "name": "Google Reviews Reputation Alerts to Slack",
+            "path": "n8n/google-reviews-reputation-alerts-slack.json",
+            "url": "https://github.com/DeepMine-Research/google-maps-workflows/blob/main/n8n/google-reviews-reputation-alerts-slack.json"
+          }
+        ]
+      },
+      "converters": {
+        "python_url": "https://github.com/DeepMine-Research/google-maps-workflows/blob/main/migrations/convert_input.py",
+        "node_url": "https://github.com/DeepMine-Research/google-maps-workflows/blob/main/migrations/convert_input.mjs"
+      },
+      "migrations": [
+        {
+          "vendor": "Compass",
+          "source": "compass/crawler-google-places",
+          "profile": "places",
+          "target": "deepmine/google-maps-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/google-maps-workflows/blob/main/migrations/from-compass-places.md"
+        },
+        {
+          "vendor": "Compass",
+          "source": "compass/Google-Maps-Reviews-Scraper",
+          "profile": "reviews",
+          "target": "deepmine/google-reviews-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/google-maps-workflows/blob/main/migrations/from-compass-reviews.md"
+        }
+      ],
+      "routes": [
+        {
+          "task": "Find local places by query and location",
+          "actor": "deepmine/google-maps-scraper"
+        },
+        {
+          "task": "Filter businesses by public contact details",
+          "actor": "deepmine/google-maps-business-leads"
+        },
+        {
+          "task": "Read Google reviews for known places",
+          "actor": "deepmine/google-reviews-scraper"
+        }
+      ]
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "repo_url": "https://github.com/DeepMine-Research/instagram-workflows",
+      "branch": "main",
+      "flagship_actors": [
+        "deepmine/instagram-profile-scraper",
+        "deepmine/instagram-reels-scraper"
+      ],
+      "actors": [
+        {
+          "slug": "deepmine/instagram-profile-scraper",
+          "name": "Instagram Profile Scraper",
+          "store_url": "https://apify.com/deepmine/instagram-profile-scraper/input"
+        },
+        {
+          "slug": "deepmine/instagram-related-profiles",
+          "name": "Instagram Related Profiles",
+          "store_url": "https://apify.com/deepmine/instagram-related-profiles/input"
+        },
+        {
+          "slug": "deepmine/instagram-scraper",
+          "name": "Instagram Scraper",
+          "store_url": "https://apify.com/deepmine/instagram-scraper/input"
+        },
+        {
+          "slug": "deepmine/instagram-comments-scraper",
+          "name": "Instagram Comments Scraper",
+          "store_url": "https://apify.com/deepmine/instagram-comments-scraper/input"
+        },
+        {
+          "slug": "deepmine/instagram-hashtag-scraper",
+          "name": "Instagram Hashtag Scraper",
+          "store_url": "https://apify.com/deepmine/instagram-hashtag-scraper/input"
+        },
+        {
+          "slug": "deepmine/instagram-stories-scraper",
+          "name": "Instagram Stories Scraper",
+          "store_url": "https://apify.com/deepmine/instagram-stories-scraper/input"
+        },
+        {
+          "slug": "deepmine/instagram-email-scraper",
+          "name": "Instagram Email Scraper",
+          "store_url": "https://apify.com/deepmine/instagram-email-scraper/input"
+        },
+        {
+          "slug": "deepmine/instagram-video-downloader",
+          "name": "Instagram Video Downloader",
+          "store_url": "https://apify.com/deepmine/instagram-video-downloader/input"
+        },
+        {
+          "slug": "deepmine/instagram-reels-scraper",
+          "name": "Instagram Reels Scraper",
+          "store_url": "https://apify.com/deepmine/instagram-reels-scraper/input"
+        },
+        {
+          "slug": "deepmine/instagram-trending-reels",
+          "name": "Instagram Trending Reels",
+          "store_url": "https://apify.com/deepmine/instagram-trending-reels/input"
+        },
+        {
+          "slug": "deepmine/instagram-influencer-finder",
+          "name": "Instagram Influencer Finder",
+          "store_url": "https://apify.com/deepmine/instagram-influencer-finder/input"
+        },
+        {
+          "slug": "deepmine/instagram-user-search",
+          "name": "Instagram User Search",
+          "store_url": "https://apify.com/deepmine/instagram-user-search/input"
+        },
+        {
+          "slug": "deepmine/instagram-reel-transcript-scraper",
+          "name": "Instagram Reel Transcript Scraper",
+          "store_url": "https://apify.com/deepmine/instagram-reel-transcript-scraper/input"
+        }
+      ],
+      "mcp": {
+        "source_url": "https://github.com/DeepMine-Research/instagram-workflows/blob/main/mcp/server.json",
+        "tools": [
+          "get-dataset-items",
+          "deepmine/instagram-profile-scraper",
+          "deepmine/instagram-related-profiles",
+          "deepmine/instagram-scraper",
+          "deepmine/instagram-comments-scraper",
+          "deepmine/instagram-hashtag-scraper",
+          "deepmine/instagram-stories-scraper",
+          "deepmine/instagram-email-scraper",
+          "deepmine/instagram-video-downloader",
+          "deepmine/instagram-reels-scraper",
+          "deepmine/instagram-trending-reels",
+          "deepmine/instagram-influencer-finder",
+          "deepmine/instagram-user-search",
+          "deepmine/instagram-reel-transcript-scraper"
+        ]
+      },
+      "skill_url": "https://github.com/DeepMine-Research/instagram-workflows/blob/main/.claude/skills/preternix-instagram/SKILL.md",
+      "n8n": {
+        "guide_url": "https://github.com/DeepMine-Research/instagram-workflows/blob/main/n8n/README.md",
+        "templates": [
+          {
+            "name": "Instagram Brand Comments to Slack and Notion",
+            "path": "n8n/instagram-brand-comments-monitor-slack.json",
+            "url": "https://github.com/DeepMine-Research/instagram-workflows/blob/main/n8n/instagram-brand-comments-monitor-slack.json"
+          },
+          {
+            "name": "Instagram Creator Outreach to Sheets and CRM",
+            "path": "n8n/instagram-creator-outreach-sheets-crm.json",
+            "url": "https://github.com/DeepMine-Research/instagram-workflows/blob/main/n8n/instagram-creator-outreach-sheets-crm.json"
+          }
+        ]
+      },
+      "converters": {
+        "python_url": "https://github.com/DeepMine-Research/instagram-workflows/blob/main/migrations/convert_input.py",
+        "node_url": "https://github.com/DeepMine-Research/instagram-workflows/blob/main/migrations/convert_input.mjs"
+      },
+      "migrations": [
+        {
+          "vendor": "Apify Official",
+          "source": "apify/instagram-scraper",
+          "profile": "apify/instagram-scraper",
+          "target": "deepmine/instagram-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/instagram-workflows/blob/main/migrations/from-apify-instagram.md#posts-reels-and-details"
+        },
+        {
+          "vendor": "Apify Official",
+          "source": "apify/instagram-scraper",
+          "profile": "apify/instagram-scraper",
+          "target": "deepmine/instagram-comments-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/instagram-workflows/blob/main/migrations/from-apify-instagram.md#comments"
+        },
+        {
+          "vendor": "Apify Official",
+          "source": "apify/instagram-profile-scraper",
+          "profile": "apify/instagram-profile-scraper",
+          "target": "deepmine/instagram-profile-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/instagram-workflows/blob/main/migrations/from-apify-instagram.md#profile-only-input"
+        },
+        {
+          "vendor": "Dami Studio",
+          "source": "dami_studio/instagram-profile-scraper",
+          "profile": "dami_studio/instagram-profile-scraper",
+          "target": "deepmine/instagram-profile-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/instagram-workflows/blob/main/migrations/from-dami-instagram.md#known-profiles"
+        },
+        {
+          "vendor": "Dami Studio",
+          "source": "dami_studio/instagram-scraper",
+          "profile": "dami_studio/instagram-scraper",
+          "target": "deepmine/instagram-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/instagram-workflows/blob/main/migrations/from-dami-instagram.md#profile-grid-and-media-links"
+        }
+      ],
+      "routes": [
+        {
+          "task": "Read known public profiles",
+          "actor": "deepmine/instagram-profile-scraper"
+        },
+        {
+          "task": "Find creators from keywords or seeds",
+          "actor": "deepmine/instagram-influencer-finder"
+        },
+        {
+          "task": "Read reels from known profiles",
+          "actor": "deepmine/instagram-reels-scraper"
+        },
+        {
+          "task": "Monitor comments on known posts or reels",
+          "actor": "deepmine/instagram-comments-scraper"
+        }
+      ]
+    },
+    {
+      "id": "serp-rag",
+      "name": "SERP & RAG",
+      "repo_url": "https://github.com/DeepMine-Research/serp-rag-workflows",
+      "branch": "main",
+      "flagship_actors": [
+        "deepmine/google-search-scraper",
+        "deepmine/rag-web-browser"
+      ],
+      "actors": [
+        {
+          "slug": "deepmine/google-search-scraper",
+          "name": "Google Search Scraper",
+          "store_url": "https://apify.com/deepmine/google-search-scraper"
+        },
+        {
+          "slug": "deepmine/google-news-scraper-rust",
+          "name": "Google News Scraper",
+          "store_url": "https://apify.com/deepmine/google-news-scraper-rust"
+        },
+        {
+          "slug": "deepmine/google-trends-api",
+          "name": "Google Trends API",
+          "store_url": "https://apify.com/deepmine/google-trends-api"
+        },
+        {
+          "slug": "deepmine/rag-web-browser",
+          "name": "RAG Web Browser",
+          "store_url": "https://apify.com/deepmine/rag-web-browser"
+        },
+        {
+          "slug": "deepmine/website-content-crawler",
+          "name": "Website Content Crawler",
+          "store_url": "https://apify.com/deepmine/website-content-crawler"
+        },
+        {
+          "slug": "deepmine/website-contact-scraper",
+          "name": "Website Contact Scraper",
+          "store_url": "https://apify.com/deepmine/website-contact-scraper"
+        },
+        {
+          "slug": "deepmine/b2b-leads-finder",
+          "name": "B2B Leads Finder",
+          "store_url": "https://apify.com/deepmine/b2b-leads-finder"
+        },
+        {
+          "slug": "deepmine/website-tech-stack-detector",
+          "name": "Website Tech Stack Detector",
+          "store_url": "https://apify.com/deepmine/website-tech-stack-detector"
+        },
+        {
+          "slug": "deepmine/shopify-store-leads",
+          "name": "Shopify Store Leads",
+          "store_url": "https://apify.com/deepmine/shopify-store-leads"
+        },
+        {
+          "slug": "deepmine/email-verifier",
+          "name": "Email Verifier",
+          "store_url": "https://apify.com/deepmine/email-verifier"
+        },
+        {
+          "slug": "deepmine/google-news-stock-ticker-news",
+          "name": "Stock Ticker News",
+          "store_url": "https://apify.com/deepmine/google-news-stock-ticker-news"
+        },
+        {
+          "slug": "deepmine/google-trending-now-api",
+          "name": "Trending Now",
+          "store_url": "https://apify.com/deepmine/google-trending-now-api"
+        },
+        {
+          "slug": "deepmine/google-trends-daily",
+          "name": "Trends Daily",
+          "store_url": "https://apify.com/deepmine/google-trends-daily"
+        },
+        {
+          "slug": "deepmine/google-trends-keyword-research",
+          "name": "Trends Keyword Research",
+          "store_url": "https://apify.com/deepmine/google-trends-keyword-research"
+        }
+      ],
+      "mcp": {
+        "source_url": "https://github.com/DeepMine-Research/serp-rag-workflows/blob/main/mcp/server.json",
+        "tools": [
+          "fetch-actor-details",
+          "call-actor",
+          "get-dataset-items",
+          "deepmine/google-search-scraper",
+          "deepmine/google-news-scraper-rust",
+          "deepmine/rag-web-browser",
+          "deepmine/website-content-crawler",
+          "deepmine/website-contact-scraper",
+          "deepmine/b2b-leads-finder"
+        ]
+      },
+      "skill_url": "https://github.com/DeepMine-Research/serp-rag-workflows/blob/main/.claude/skills/preternix-serp-rag/SKILL.md",
+      "n8n": {
+        "guide_url": "https://github.com/DeepMine-Research/serp-rag-workflows/blob/main/n8n/README.md",
+        "templates": [
+          {
+            "name": "Google SERP Rank Monitor to Sheets and Slack",
+            "path": "n8n/serp-rank-monitor-sheets-slack.json",
+            "url": "https://github.com/DeepMine-Research/serp-rag-workflows/blob/main/n8n/serp-rank-monitor-sheets-slack.json"
+          },
+          {
+            "name": "Web Markdown Knowledge Base to Qdrant",
+            "path": "n8n/web-rag-markdown-knowledge-base.json",
+            "url": "https://github.com/DeepMine-Research/serp-rag-workflows/blob/main/n8n/web-rag-markdown-knowledge-base.json"
+          }
+        ]
+      },
+      "converters": {
+        "python_url": "https://github.com/DeepMine-Research/serp-rag-workflows/blob/main/migrations/convert_input.py",
+        "node_url": "https://github.com/DeepMine-Research/serp-rag-workflows/blob/main/migrations/convert_input.mjs"
+      },
+      "migrations": [
+        {
+          "vendor": "Apify Official",
+          "source": "apify/google-search-scraper",
+          "profile": "google-search",
+          "target": "deepmine/google-search-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/serp-rag-workflows/blob/main/migrations/from-apify-google-search.md"
+        },
+        {
+          "vendor": "Apify Official",
+          "source": "apify/rag-web-browser",
+          "profile": "rag-web-browser",
+          "target": "deepmine/rag-web-browser",
+          "guide_url": "https://github.com/DeepMine-Research/serp-rag-workflows/blob/main/migrations/from-apify-rag-web-browser.md"
+        },
+        {
+          "vendor": "Apify Official",
+          "source": "apify/website-content-crawler",
+          "profile": "website-content-crawler",
+          "target": "deepmine/website-content-crawler",
+          "guide_url": "https://github.com/DeepMine-Research/serp-rag-workflows/blob/main/migrations/from-apify-website-content-crawler.md"
+        }
+      ],
+      "routes": [
+        {
+          "task": "Track Google organic rankings",
+          "actor": "deepmine/google-search-scraper"
+        },
+        {
+          "task": "Search and fetch pages with source URLs",
+          "actor": "deepmine/rag-web-browser"
+        },
+        {
+          "task": "Crawl static documentation to Markdown",
+          "actor": "deepmine/website-content-crawler"
+        },
+        {
+          "task": "Find public website business contacts",
+          "actor": "deepmine/website-contact-scraper"
+        }
+      ]
+    },
+    {
+      "id": "amazon-ecommerce",
+      "name": "Amazon & E-commerce",
+      "repo_url": "https://github.com/DeepMine-Research/amazon-ecommerce-workflows",
+      "branch": "main",
+      "flagship_actors": [
+        "deepmine/amazon-scraper",
+        "deepmine/amazon-asin-scraper"
+      ],
+      "actors": [
+        {
+          "slug": "deepmine/amazon-scraper",
+          "name": "Amazon Scraper",
+          "store_url": "https://apify.com/deepmine/amazon-scraper"
+        },
+        {
+          "slug": "deepmine/amazon-search-scraper",
+          "name": "Amazon Search Scraper",
+          "store_url": "https://apify.com/deepmine/amazon-search-scraper"
+        },
+        {
+          "slug": "deepmine/amazon-asin-scraper",
+          "name": "Amazon ASIN Scraper",
+          "store_url": "https://apify.com/deepmine/amazon-asin-scraper"
+        },
+        {
+          "slug": "deepmine/amazon-best-sellers-scraper",
+          "name": "Amazon Best Sellers Scraper",
+          "store_url": "https://apify.com/deepmine/amazon-best-sellers-scraper"
+        },
+        {
+          "slug": "deepmine/amazon-best-sellers-rank-tracker",
+          "name": "Amazon Best Sellers Rank Tracker",
+          "store_url": "https://apify.com/deepmine/amazon-best-sellers-rank-tracker"
+        },
+        {
+          "slug": "deepmine/amazon-seller-contacts-scraper",
+          "name": "Amazon Seller Contacts Scraper",
+          "store_url": "https://apify.com/deepmine/amazon-seller-contacts-scraper"
+        },
+        {
+          "slug": "deepmine/amazon-reviews-scraper",
+          "name": "Amazon Reviews Scraper",
+          "store_url": null,
+          "requires_access": true
+        }
+      ],
+      "mcp": {
+        "source_url": "https://github.com/DeepMine-Research/amazon-ecommerce-workflows/blob/main/mcp/apify-mcp-config.json",
+        "tools": [
+          "fetch-actor-details",
+          "call-actor",
+          "get-dataset-items",
+          "deepmine/amazon-scraper",
+          "deepmine/amazon-search-scraper",
+          "deepmine/amazon-asin-scraper",
+          "deepmine/amazon-best-sellers-scraper",
+          "deepmine/amazon-best-sellers-rank-tracker",
+          "deepmine/amazon-seller-contacts-scraper"
+        ]
+      },
+      "skill_url": "https://github.com/DeepMine-Research/amazon-ecommerce-workflows/blob/main/skills/amazon-ecommerce/SKILL.md",
+      "n8n": {
+        "guide_url": "https://github.com/DeepMine-Research/amazon-ecommerce-workflows/blob/main/README.md",
+        "templates": [
+          {
+            "name": "Amazon Price and Stock Alerts to Slack and Sheets",
+            "path": "workflows/n8n/amazon-price-stock-alert-slack-sheets.json",
+            "url": "https://github.com/DeepMine-Research/amazon-ecommerce-workflows/blob/main/workflows/n8n/amazon-price-stock-alert-slack-sheets.json"
+          },
+          {
+            "name": "Amazon Review Intelligence to Notion or CRM",
+            "path": "workflows/n8n/amazon-review-intelligence-notion.json",
+            "url": "https://github.com/DeepMine-Research/amazon-ecommerce-workflows/blob/main/workflows/n8n/amazon-review-intelligence-notion.json"
+          }
+        ]
+      },
+      "converters": {
+        "python_url": "https://github.com/DeepMine-Research/amazon-ecommerce-workflows/blob/main/migrations/convert_input.py",
+        "node_url": "https://github.com/DeepMine-Research/amazon-ecommerce-workflows/blob/main/migrations/convert-input.mjs"
+      },
+      "migrations": [
+        {
+          "vendor": "Junglee",
+          "source": "junglee/Amazon-crawler",
+          "profile": "junglee-product",
+          "target": "deepmine/amazon-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/amazon-ecommerce-workflows/blob/main/migrations/from-junglee.md"
+        },
+        {
+          "vendor": "Junglee",
+          "source": "junglee/Amazon-crawler",
+          "profile": "junglee-search",
+          "target": "deepmine/amazon-search-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/amazon-ecommerce-workflows/blob/main/migrations/from-junglee.md"
+        },
+        {
+          "vendor": "Axesso",
+          "source": "axesso_data/amazon-product-details-scraper",
+          "profile": "axesso-product",
+          "target": "deepmine/amazon-asin-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/amazon-ecommerce-workflows/blob/main/migrations/from-axesso.md"
+        },
+        {
+          "vendor": "Axesso",
+          "source": "axesso_data/amazon-product-details-scraper",
+          "profile": "axesso-sellers",
+          "target": "deepmine/amazon-seller-contacts-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/amazon-ecommerce-workflows/blob/main/migrations/from-axesso.md"
+        },
+        {
+          "vendor": "Axesso",
+          "source": "axesso_data/amazon-reviews-scraper",
+          "profile": "axesso-reviews",
+          "target": "deepmine/amazon-reviews-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/amazon-ecommerce-workflows/blob/main/migrations/from-axesso.md"
+        }
+      ],
+      "routes": [
+        {
+          "task": "Find Amazon keyword results",
+          "actor": "deepmine/amazon-search-scraper"
+        },
+        {
+          "task": "Look up price, stock or review previews by ASIN",
+          "actor": "deepmine/amazon-asin-scraper"
+        },
+        {
+          "task": "Track category rank over time",
+          "actor": "deepmine/amazon-best-sellers-rank-tracker"
+        }
+      ]
+    },
+    {
+      "id": "real-estate-travel",
+      "name": "Real Estate & Travel",
+      "repo_url": "https://github.com/DeepMine-Research/real-estate-travel-workflows",
+      "branch": "main",
+      "flagship_actors": [
+        "deepmine/zillow-scraper",
+        "deepmine/airbnb-scraper"
+      ],
+      "actors": [
+        {
+          "slug": "deepmine/zillow-scraper",
+          "name": "Zillow Scraper",
+          "store_url": "https://apify.com/deepmine/zillow-scraper"
+        },
+        {
+          "slug": "deepmine/zillow-rentals-scraper",
+          "name": "Zillow Rentals Scraper",
+          "store_url": "https://apify.com/deepmine/zillow-rentals-scraper"
+        },
+        {
+          "slug": "deepmine/zillow-property-details-scraper",
+          "name": "Zillow Property Details Scraper",
+          "store_url": "https://apify.com/deepmine/zillow-property-details-scraper"
+        },
+        {
+          "slug": "deepmine/airbnb-scraper",
+          "name": "Airbnb Scraper",
+          "store_url": "https://apify.com/deepmine/airbnb-scraper"
+        },
+        {
+          "slug": "deepmine/airbnb-listing-scraper",
+          "name": "Airbnb Listing Scraper",
+          "store_url": "https://apify.com/deepmine/airbnb-listing-scraper"
+        },
+        {
+          "slug": "deepmine/airbnb-reviews-scraper",
+          "name": "Airbnb Reviews Scraper",
+          "store_url": "https://apify.com/deepmine/airbnb-reviews-scraper"
+        },
+        {
+          "slug": "deepmine/booking-hotels-rust",
+          "name": "Booking.com Hotels Search Scraper",
+          "store_url": "https://apify.com/deepmine/booking-hotels-rust"
+        },
+        {
+          "slug": "deepmine/booking-hotel-prices",
+          "name": "Booking.com Hotel Prices Scraper",
+          "store_url": "https://apify.com/deepmine/booking-hotel-prices"
+        },
+        {
+          "slug": "deepmine/booking-reviews-rust",
+          "name": "Booking.com Reviews Scraper",
+          "store_url": "https://apify.com/deepmine/booking-reviews-rust"
+        },
+        {
+          "slug": "deepmine/tripadvisor-scraper-rust",
+          "name": "Tripadvisor Scraper",
+          "store_url": "https://apify.com/deepmine/tripadvisor-scraper-rust"
+        },
+        {
+          "slug": "deepmine/tripadvisor-attraction-reviews",
+          "name": "Tripadvisor Attraction Reviews",
+          "store_url": "https://apify.com/deepmine/tripadvisor-attraction-reviews"
+        },
+        {
+          "slug": "deepmine/google-hotels-scraper",
+          "name": "Google Hotels Scraper",
+          "store_url": "https://apify.com/deepmine/google-hotels-scraper"
+        },
+        {
+          "slug": "deepmine/agoda-reviews-rust",
+          "name": "Agoda Reviews Scraper",
+          "store_url": "https://apify.com/deepmine/agoda-reviews-rust"
+        },
+        {
+          "slug": "deepmine/tripcom-reviews-rust",
+          "name": "Trip.com Reviews Scraper",
+          "store_url": "https://apify.com/deepmine/tripcom-reviews-rust"
+        },
+        {
+          "slug": "deepmine/zoover-reviews-rust",
+          "name": "Zoover Reviews Scraper",
+          "store_url": "https://apify.com/deepmine/zoover-reviews-rust"
+        }
+      ],
+      "mcp": {
+        "source_url": "https://github.com/DeepMine-Research/real-estate-travel-workflows/blob/main/mcp/apify-mcp-config.json",
+        "tools": [
+          "fetch-actor-details",
+          "call-actor",
+          "get-dataset-items",
+          "deepmine/zillow-scraper",
+          "deepmine/zillow-rentals-scraper",
+          "deepmine/zillow-property-details-scraper",
+          "deepmine/airbnb-scraper",
+          "deepmine/airbnb-listing-scraper",
+          "deepmine/airbnb-reviews-scraper",
+          "deepmine/booking-hotels-rust",
+          "deepmine/booking-hotel-prices",
+          "deepmine/booking-reviews-rust",
+          "deepmine/tripadvisor-scraper-rust",
+          "deepmine/tripadvisor-attraction-reviews",
+          "deepmine/google-hotels-scraper",
+          "deepmine/agoda-reviews-rust",
+          "deepmine/tripcom-reviews-rust",
+          "deepmine/zoover-reviews-rust"
+        ]
+      },
+      "skill_url": "https://github.com/DeepMine-Research/real-estate-travel-workflows/blob/main/skills/real-estate-travel/SKILL.md",
+      "n8n": {
+        "guide_url": "https://github.com/DeepMine-Research/real-estate-travel-workflows/blob/main/workflows/n8n/README.md",
+        "templates": [
+          {
+            "name": "Airbnb and Booking.com Comp Prices to Notion",
+            "path": "workflows/n8n/str-comp-pricing-tracker-notion.json",
+            "url": "https://github.com/DeepMine-Research/real-estate-travel-workflows/blob/main/workflows/n8n/str-comp-pricing-tracker-notion.json"
+          },
+          {
+            "name": "Zillow New Listings and Price Cuts to Slack and Sheets",
+            "path": "workflows/n8n/zillow-deal-price-drop-alert-slack-sheets.json",
+            "url": "https://github.com/DeepMine-Research/real-estate-travel-workflows/blob/main/workflows/n8n/zillow-deal-price-drop-alert-slack-sheets.json"
+          }
+        ]
+      },
+      "converters": {
+        "python_url": "https://github.com/DeepMine-Research/real-estate-travel-workflows/blob/main/migrations/convert_input.py",
+        "node_url": "https://github.com/DeepMine-Research/real-estate-travel-workflows/blob/main/migrations/convert_input.mjs"
+      },
+      "migrations": [
+        {
+          "vendor": "Maxcopell",
+          "source": "maxcopell/zillow-scraper",
+          "profile": "zillow-scraper",
+          "target": "deepmine/zillow-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/real-estate-travel-workflows/blob/main/migrations/zillow-scraper.md"
+        },
+        {
+          "vendor": "Maxcopell",
+          "source": "maxcopell/zillow-zip-search",
+          "profile": "zillow-zip-search",
+          "target": "deepmine/zillow-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/real-estate-travel-workflows/blob/main/migrations/zillow-scraper.md"
+        },
+        {
+          "vendor": "Tri_angle",
+          "source": "tri_angle/airbnb-scraper",
+          "profile": "airbnb",
+          "target": "deepmine/airbnb-scraper",
+          "guide_url": "https://github.com/DeepMine-Research/real-estate-travel-workflows/blob/main/migrations/airbnb-booking-travel.md#airbnb"
+        },
+        {
+          "vendor": "Voyager",
+          "source": "voyager/booking-scraper",
+          "profile": "booking",
+          "target": "deepmine/booking-hotels-rust",
+          "guide_url": "https://github.com/DeepMine-Research/real-estate-travel-workflows/blob/main/migrations/airbnb-booking-travel.md#bookingcom"
+        },
+        {
+          "vendor": "Maxcopell",
+          "source": "maxcopell/tripadvisor",
+          "profile": "tripadvisor",
+          "target": "deepmine/tripadvisor-scraper-rust",
+          "guide_url": "https://github.com/DeepMine-Research/real-estate-travel-workflows/blob/main/migrations/airbnb-booking-travel.md#tripadvisor"
+        }
+      ],
+      "routes": [
+        {
+          "task": "Find for-sale homes, rentals or sold listings",
+          "actor": "deepmine/zillow-scraper"
+        },
+        {
+          "task": "Compare Airbnb stays for specific dates",
+          "actor": "deepmine/airbnb-scraper"
+        },
+        {
+          "task": "Compare Booking.com whole-stay quotes",
+          "actor": "deepmine/booking-hotel-prices"
+        },
+        {
+          "task": "Read Tripadvisor place reviews",
+          "actor": "deepmine/tripadvisor-scraper-rust"
+        }
+      ]
+    }
+  ]
+}
