@@ -118,6 +118,16 @@
             "url": "https://github.com/DeepMine-Research/reddit-workflows/blob/main/n8n/reddit-brand-monitor-google-sheets-crm.json"
           },
           {
+            "name": "Reddit Brand Sentiment Pipeline",
+            "path": "n8n/reddit-brand-sentiment-pipeline.json",
+            "url": "https://github.com/DeepMine-Research/reddit-workflows/blob/main/n8n/reddit-brand-sentiment-pipeline.json"
+          },
+          {
+            "name": "Reddit Comment Thread Export to Google Sheets",
+            "path": "n8n/reddit-comment-thread-export.json",
+            "url": "https://github.com/DeepMine-Research/reddit-workflows/blob/main/n8n/reddit-comment-thread-export.json"
+          },
+          {
             "name": "Reddit Lead Alerts to Slack and Notion",
             "path": "n8n/reddit-lead-alerts-slack-notion.json",
             "url": "https://github.com/DeepMine-Research/reddit-workflows/blob/main/n8n/reddit-lead-alerts-slack-notion.json"
@@ -126,6 +136,16 @@
             "name": "Reddit Lead Finder to Google Sheets",
             "path": "n8n/reddit-lead-finder-sheets.json",
             "url": "https://github.com/DeepMine-Research/reddit-workflows/blob/main/n8n/reddit-lead-finder-sheets.json"
+          },
+          {
+            "name": "Reddit Lead Monitoring to Google Sheets (No Cookies)",
+            "path": "n8n/reddit-lead-monitoring-no-cookies.json",
+            "url": "https://github.com/DeepMine-Research/reddit-workflows/blob/main/n8n/reddit-lead-monitoring-no-cookies.json"
+          },
+          {
+            "name": "Reddit RSS Feed Replacement (Subreddit New Posts)",
+            "path": "n8n/reddit-rss-feed-replacement.json",
+            "url": "https://github.com/DeepMine-Research/reddit-workflows/blob/main/n8n/reddit-rss-feed-replacement.json"
           },
           {
             "name": "Daily Subreddit Trends Digest",
@@ -901,9 +921,29 @@
         "guide_url": "https://github.com/DeepMine-Research/google-maps-workflows/blob/main/README.md",
         "templates": [
           {
+            "name": "Google Maps B2B Lead Pipeline to Sheets and HubSpot",
+            "path": "n8n/google-maps-b2b-lead-pipeline.json",
+            "url": "https://github.com/DeepMine-Research/google-maps-workflows/blob/main/n8n/google-maps-b2b-lead-pipeline.json"
+          },
+          {
+            "name": "Google Maps Competitor and Popular Times Tracker",
+            "path": "n8n/google-maps-competitor-popular-times.json",
+            "url": "https://github.com/DeepMine-Research/google-maps-workflows/blob/main/n8n/google-maps-competitor-popular-times.json"
+          },
+          {
             "name": "Google Maps Local Leads to Sheets and CRM",
             "path": "n8n/google-maps-local-leads-sheets-crm.json",
             "url": "https://github.com/DeepMine-Research/google-maps-workflows/blob/main/n8n/google-maps-local-leads-sheets-crm.json"
+          },
+          {
+            "name": "Google Maps No-Website Lead Finder",
+            "path": "n8n/google-maps-no-website-leads.json",
+            "url": "https://github.com/DeepMine-Research/google-maps-workflows/blob/main/n8n/google-maps-no-website-leads.json"
+          },
+          {
+            "name": "Google Maps Review and Owner Reply Monitor",
+            "path": "n8n/google-maps-review-reply-monitor.json",
+            "url": "https://github.com/DeepMine-Research/google-maps-workflows/blob/main/n8n/google-maps-review-reply-monitor.json"
           },
           {
             "name": "Google Reviews Reputation Alerts to Slack",
