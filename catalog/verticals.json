@@ -31,7 +31,7 @@
       "branch": "main",
       "flagship_actors": [
         "deepmine/reddit-scraper",
-        "deepmine/reddit-brand-monitor"
+        "deepmine/reddit-mentions-scraper"
       ],
       "actors": [
         {
@@ -60,11 +60,6 @@
           "store_url": "https://apify.com/deepmine/reddit-search-scraper"
         },
         {
-          "slug": "deepmine/reddit-user-scraper",
-          "name": "Reddit User Scraper",
-          "store_url": "https://apify.com/deepmine/reddit-user-scraper"
-        },
-        {
           "slug": "deepmine/reddit-api",
           "name": "Reddit API",
           "store_url": "https://apify.com/deepmine/reddit-api"
@@ -88,16 +83,6 @@
           "slug": "deepmine/reddit-lead-gen-scraper",
           "name": "Reddit Lead Generation Scraper",
           "store_url": "https://apify.com/deepmine/reddit-lead-gen-scraper"
-        },
-        {
-          "slug": "deepmine/reddit-brand-monitor",
-          "name": "Reddit Brand Monitor",
-          "store_url": "https://apify.com/deepmine/reddit-brand-monitor"
-        },
-        {
-          "slug": "deepmine/reddit-sentiment-tracker",
-          "name": "Reddit Sentiment Tracker",
-          "store_url": "https://apify.com/deepmine/reddit-sentiment-tracker"
         }
       ],
       "mcp": {
@@ -111,14 +96,11 @@
           "deepmine/reddit-comments-scraper",
           "deepmine/subreddit-scraper",
           "deepmine/reddit-search-scraper",
-          "deepmine/reddit-user-scraper",
           "deepmine/reddit-api",
           "deepmine/reddit-subreddit-finder",
           "deepmine/subreddit-trend-finder",
           "deepmine/reddit-mentions-scraper",
-          "deepmine/reddit-lead-gen-scraper",
-          "deepmine/reddit-brand-monitor",
-          "deepmine/reddit-sentiment-tracker"
+          "deepmine/reddit-lead-gen-scraper"
         ]
       },
       "skill_url": null,
@@ -214,7 +196,7 @@
         },
         {
           "task": "Track brand mentions",
-          "actor": "deepmine/reddit-brand-monitor"
+          "actor": "deepmine/reddit-mentions-scraper"
         },
         {
           "task": "Find public buying or recommendation requests",
@@ -268,11 +250,6 @@
           "store_url": "https://apify.com/deepmine/youtube-comments-scraper"
         },
         {
-          "slug": "deepmine/youtube-playlist-scraper",
-          "name": "YouTube Playlist Scraper",
-          "store_url": "https://apify.com/deepmine/youtube-playlist-scraper"
-        },
-        {
           "slug": "deepmine/youtube-search-scraper",
           "name": "YouTube Search Scraper",
           "store_url": "https://apify.com/deepmine/youtube-search-scraper"
@@ -291,16 +268,6 @@
           "slug": "deepmine/youtube-similar-channels",
           "name": "YouTube Similar Channels Finder",
           "store_url": "https://apify.com/deepmine/youtube-similar-channels"
-        },
-        {
-          "slug": "deepmine/youtube-subtitles-downloader",
-          "name": "YouTube Subtitles Downloader",
-          "store_url": "https://apify.com/deepmine/youtube-subtitles-downloader"
-        },
-        {
-          "slug": "deepmine/youtube-to-text",
-          "name": "YouTube to Text",
-          "store_url": "https://apify.com/deepmine/youtube-to-text"
         },
         {
           "slug": "deepmine/youtube-transcript-scraper",
@@ -331,14 +298,11 @@
           "deepmine/youtube-channel-scraper",
           "deepmine/youtube-channel-search-scraper",
           "deepmine/youtube-comments-scraper",
-          "deepmine/youtube-playlist-scraper",
           "deepmine/youtube-scraper",
           "deepmine/youtube-search-scraper",
           "deepmine/youtube-shorts-downloader",
           "deepmine/youtube-shorts-scraper",
           "deepmine/youtube-similar-channels",
-          "deepmine/youtube-subtitles-downloader",
-          "deepmine/youtube-to-text",
           "deepmine/youtube-transcript-scraper",
           "deepmine/youtube-video-details-scraper",
           "deepmine/youtube-video-downloader"
@@ -408,11 +372,6 @@
           "store_url": "https://apify.com/deepmine/tiktok-profile-videos/input-schema"
         },
         {
-          "slug": "deepmine/tiktok-hashtag-videos",
-          "name": "TikTok Hashtag Videos",
-          "store_url": "https://apify.com/deepmine/tiktok-hashtag-videos/input-schema"
-        },
-        {
           "slug": "deepmine/tiktok-comments-scraper",
           "name": "TikTok Comments Scraper",
           "store_url": "https://apify.com/deepmine/tiktok-comments-scraper/input-schema"
@@ -421,11 +380,6 @@
           "slug": "deepmine/tiktok-video-details",
           "name": "TikTok Video Details",
           "store_url": "https://apify.com/deepmine/tiktok-video-details/input-schema"
-        },
-        {
-          "slug": "deepmine/tiktok-transcripts",
-          "name": "TikTok Transcripts",
-          "store_url": "https://apify.com/deepmine/tiktok-transcripts/input-schema"
         },
         {
           "slug": "deepmine/tiktok-subtitles",
@@ -481,10 +435,8 @@
           "deepmine/tiktok-search-api",
           "deepmine/tiktok-scraper",
           "deepmine/tiktok-profile-videos",
-          "deepmine/tiktok-hashtag-videos",
           "deepmine/tiktok-comments-scraper",
           "deepmine/tiktok-video-details",
-          "deepmine/tiktok-transcripts",
           "deepmine/tiktok-subtitles",
           "deepmine/tiktok-video-downloader"
         ]
@@ -542,7 +494,7 @@
           "vendor": "Clockworks",
           "source": "clockworks/tiktok-hashtag-scraper",
           "profile": "clockworks-hashtag",
-          "target": "deepmine/tiktok-hashtag-videos",
+          "target": "deepmine/tiktok-scraper",
           "guide_url": "https://github.com/DeepMine-Research/tiktok-workflows/blob/main/migrations/from-clockworks.md#hashtag-feeds-hashtag-videos"
         },
         {
@@ -599,7 +551,7 @@
         },
         {
           "task": "Get native captions when available",
-          "actor": "deepmine/tiktok-transcripts"
+          "actor": "deepmine/tiktok-subtitles"
         }
       ]
     },
@@ -634,29 +586,9 @@
           "store_url": "https://apify.com/deepmine/facebook-ad-leads/input-schema"
         },
         {
-          "slug": "deepmine/facebook-ads-monitor",
-          "name": "facebook-ads-monitor",
-          "store_url": "https://apify.com/deepmine/facebook-ads-monitor/input-schema"
-        },
-        {
           "slug": "deepmine/facebook-video-ads",
           "name": "facebook-video-ads",
           "store_url": "https://apify.com/deepmine/facebook-video-ads/input-schema"
-        },
-        {
-          "slug": "deepmine/instagram-ads-scraper",
-          "name": "instagram-ads-scraper",
-          "store_url": "https://apify.com/deepmine/instagram-ads-scraper/input-schema"
-        },
-        {
-          "slug": "deepmine/meta-ad-saturation-tracker",
-          "name": "meta-ad-saturation-tracker",
-          "store_url": "https://apify.com/deepmine/meta-ad-saturation-tracker/input-schema"
-        },
-        {
-          "slug": "deepmine/meta-brand-mention-monitor",
-          "name": "meta-brand-mention-monitor",
-          "store_url": "https://apify.com/deepmine/meta-brand-mention-monitor/input-schema"
         }
       ],
       "mcp": {
@@ -668,11 +600,7 @@
           "deepmine/meta-ad-monitor",
           "deepmine/meta-ad-spy",
           "deepmine/facebook-ad-leads",
-          "deepmine/facebook-ads-monitor",
-          "deepmine/facebook-video-ads",
-          "deepmine/instagram-ads-scraper",
-          "deepmine/meta-ad-saturation-tracker",
-          "deepmine/meta-brand-mention-monitor"
+          "deepmine/facebook-video-ads"
         ]
       },
       "skill_url": "https://github.com/DeepMine-Research/meta-ads-workflows/blob/main/.claude/skills/preternix-meta-ads/SKILL.md",
@@ -742,16 +670,6 @@
           "store_url": "https://apify.com/deepmine/linkedin-jobs-search/input-schema"
         },
         {
-          "slug": "deepmine/new-linkedin-jobs",
-          "name": "New LinkedIn Jobs",
-          "store_url": "https://apify.com/deepmine/new-linkedin-jobs/input-schema"
-        },
-        {
-          "slug": "deepmine/linkedin-company-jobs-scraper",
-          "name": "Company Jobs Scraper",
-          "store_url": "https://apify.com/deepmine/linkedin-company-jobs-scraper/input-schema"
-        },
-        {
           "slug": "deepmine/linkedin-job-details-scraper",
           "name": "Job Details Scraper",
           "store_url": "https://apify.com/deepmine/linkedin-job-details-scraper/input-schema"
@@ -775,11 +693,6 @@
           "slug": "deepmine/linkedin-profile-finder",
           "name": "Profile Finder",
           "store_url": "https://apify.com/deepmine/linkedin-profile-finder/input-schema"
-        },
-        {
-          "slug": "deepmine/linkedin-profile-search-by-name",
-          "name": "Profile Search by Name",
-          "store_url": "https://apify.com/deepmine/linkedin-profile-search-by-name/input-schema"
         },
         {
           "slug": "deepmine/linkedin-company-scraper",
@@ -817,11 +730,6 @@
           "store_url": "https://apify.com/deepmine/linkedin-profile-posts/input-schema"
         },
         {
-          "slug": "deepmine/linkedin-profile-posts-monitor",
-          "name": "Profile Posts Monitor",
-          "store_url": "https://apify.com/deepmine/linkedin-profile-posts-monitor/input-schema"
-        },
-        {
           "slug": "deepmine/linkedin-company-posts",
           "name": "Company Posts",
           "store_url": "https://apify.com/deepmine/linkedin-company-posts/input-schema"
@@ -846,7 +754,6 @@
           "deepmine/linkedin-post-scraper",
           "deepmine/linkedin-profile-posts",
           "deepmine/linkedin-company-posts",
-          "deepmine/linkedin-profile-posts-monitor",
           "deepmine/linkedin-ad-library"
         ]
       },
@@ -915,7 +822,7 @@
         },
         {
           "task": "Track new public posts from known profiles",
-          "actor": "deepmine/linkedin-profile-posts-monitor"
+          "actor": "deepmine/linkedin-profile-posts"
         }
       ]
     },
@@ -935,34 +842,14 @@
           "store_url": "https://apify.com/deepmine/google-maps-scraper/input-schema"
         },
         {
-          "slug": "deepmine/google-maps-extractor",
-          "name": "Google Maps Extractor",
-          "store_url": "https://apify.com/deepmine/google-maps-extractor/input-schema"
-        },
-        {
-          "slug": "deepmine/google-maps-business-leads",
-          "name": "Google Maps Business Leads",
-          "store_url": "https://apify.com/deepmine/google-maps-business-leads/input-schema"
-        },
-        {
           "slug": "deepmine/google-maps-email-extractor",
           "name": "Google Maps Email Extractor",
           "store_url": "https://apify.com/deepmine/google-maps-email-extractor/input-schema"
         },
         {
-          "slug": "deepmine/google-maps-no-website-leads",
-          "name": "Google Maps No-Website Leads",
-          "store_url": "https://apify.com/deepmine/google-maps-no-website-leads/input-schema"
-        },
-        {
           "slug": "deepmine/google-maps-place-details-scraper",
           "name": "Google Maps Place Details Scraper",
           "store_url": "https://apify.com/deepmine/google-maps-place-details-scraper/input-schema"
-        },
-        {
-          "slug": "deepmine/google-maps-instagram-leads",
-          "name": "Google Maps Instagram Leads",
-          "store_url": "https://apify.com/deepmine/google-maps-instagram-leads/input-schema"
         },
         {
           "slug": "deepmine/google-maps-photos-scraper",
@@ -980,29 +867,9 @@
           "store_url": "https://apify.com/deepmine/google-maps-reviews-scraper/input-schema"
         },
         {
-          "slug": "deepmine/google-maps-reviews-by-keyword",
-          "name": "Google Maps Reviews by Keyword",
-          "store_url": "https://apify.com/deepmine/google-maps-reviews-by-keyword/input-schema"
-        },
-        {
-          "slug": "deepmine/google-maps-negative-reviews",
-          "name": "Google Maps Negative Reviews",
-          "store_url": "https://apify.com/deepmine/google-maps-negative-reviews/input-schema"
-        },
-        {
-          "slug": "deepmine/google-maps",
-          "name": "Google Maps",
-          "store_url": "https://apify.com/deepmine/google-maps/input-schema"
-        },
-        {
           "slug": "deepmine/google-maps-crawler",
           "name": "Google Maps Crawler",
           "store_url": "https://apify.com/deepmine/google-maps-crawler/input-schema"
-        },
-        {
-          "slug": "deepmine/google-places-api",
-          "name": "Google Places API",
-          "store_url": "https://apify.com/deepmine/google-places-api/input-schema"
         },
         {
           "slug": "deepmine/maps-scraper",
@@ -1022,17 +889,11 @@
           "call-actor",
           "get-dataset-items",
           "deepmine/google-maps-scraper",
-          "deepmine/google-maps-extractor",
-          "deepmine/google-maps-business-leads",
           "deepmine/google-maps-email-extractor",
-          "deepmine/google-maps-no-website-leads",
           "deepmine/google-maps-place-details-scraper",
-          "deepmine/google-maps-instagram-leads",
           "deepmine/google-maps-photos-scraper",
           "deepmine/google-reviews-scraper",
-          "deepmine/google-maps-reviews-scraper",
-          "deepmine/google-maps-reviews-by-keyword",
-          "deepmine/google-maps-negative-reviews"
+          "deepmine/google-maps-reviews-scraper"
         ]
       },
       "skill_url": "https://github.com/DeepMine-Research/google-maps-workflows/blob/main/.claude/skills/preternix-google-maps/SKILL.md",
@@ -1078,7 +939,7 @@
         },
         {
           "task": "Filter businesses by public contact details",
-          "actor": "deepmine/google-maps-business-leads"
+          "actor": "deepmine/google-maps-scraper"
         },
         {
           "task": "Read Google reviews for known places",
@@ -1318,24 +1179,9 @@
           "store_url": "https://apify.com/deepmine/email-verifier"
         },
         {
-          "slug": "deepmine/google-news-stock-ticker-news",
-          "name": "Stock Ticker News",
-          "store_url": "https://apify.com/deepmine/google-news-stock-ticker-news"
-        },
-        {
           "slug": "deepmine/google-trending-now-api",
           "name": "Trending Now",
           "store_url": "https://apify.com/deepmine/google-trending-now-api"
-        },
-        {
-          "slug": "deepmine/google-trends-daily",
-          "name": "Trends Daily",
-          "store_url": "https://apify.com/deepmine/google-trends-daily"
-        },
-        {
-          "slug": "deepmine/google-trends-keyword-research",
-          "name": "Trends Keyword Research",
-          "store_url": "https://apify.com/deepmine/google-trends-keyword-research"
         }
       ],
       "mcp": {
@@ -1420,8 +1266,7 @@
       "repo_url": "https://github.com/DeepMine-Research/amazon-ecommerce-workflows",
       "branch": "main",
       "flagship_actors": [
-        "deepmine/amazon-scraper",
-        "deepmine/amazon-asin-scraper"
+        "deepmine/amazon-scraper"
       ],
       "actors": [
         {
@@ -1435,19 +1280,9 @@
           "store_url": "https://apify.com/deepmine/amazon-search-scraper"
         },
         {
-          "slug": "deepmine/amazon-asin-scraper",
-          "name": "Amazon ASIN Scraper",
-          "store_url": "https://apify.com/deepmine/amazon-asin-scraper"
-        },
-        {
           "slug": "deepmine/amazon-best-sellers-scraper",
           "name": "Amazon Best Sellers Scraper",
           "store_url": "https://apify.com/deepmine/amazon-best-sellers-scraper"
-        },
-        {
-          "slug": "deepmine/amazon-best-sellers-rank-tracker",
-          "name": "Amazon Best Sellers Rank Tracker",
-          "store_url": "https://apify.com/deepmine/amazon-best-sellers-rank-tracker"
         },
         {
           "slug": "deepmine/amazon-seller-contacts-scraper",
@@ -1463,9 +1298,7 @@
           "get-dataset-items",
           "deepmine/amazon-scraper",
           "deepmine/amazon-search-scraper",
-          "deepmine/amazon-asin-scraper",
           "deepmine/amazon-best-sellers-scraper",
-          "deepmine/amazon-best-sellers-rank-tracker",
           "deepmine/amazon-seller-contacts-scraper"
         ]
       },
@@ -1508,7 +1341,7 @@
           "vendor": "Axesso",
           "source": "axesso_data/amazon-product-details-scraper",
           "profile": "axesso-product",
-          "target": "deepmine/amazon-asin-scraper",
+          "target": "deepmine/amazon-scraper",
           "guide_url": "https://github.com/DeepMine-Research/amazon-ecommerce-workflows/blob/main/migrations/from-axesso.md"
         },
         {
@@ -1522,7 +1355,7 @@
           "vendor": "Axesso",
           "source": "axesso_data/amazon-reviews-scraper",
           "profile": "axesso-reviews",
-          "target": "deepmine/amazon-asin-scraper",
+          "target": "deepmine/amazon-scraper",
           "guide_url": "https://github.com/DeepMine-Research/amazon-ecommerce-workflows/blob/main/migrations/from-axesso.md"
         }
       ],
@@ -1533,11 +1366,11 @@
         },
         {
           "task": "Look up price, stock or review previews by ASIN",
-          "actor": "deepmine/amazon-asin-scraper"
+          "actor": "deepmine/amazon-scraper"
         },
         {
           "task": "Track category rank over time",
-          "actor": "deepmine/amazon-best-sellers-rank-tracker"
+          "actor": "deepmine/amazon-scraper"
         }
       ]
     },
@@ -1587,11 +1420,6 @@
           "store_url": "https://apify.com/deepmine/booking-hotels-rust"
         },
         {
-          "slug": "deepmine/booking-hotel-prices",
-          "name": "Booking.com Hotel Prices Scraper",
-          "store_url": "https://apify.com/deepmine/booking-hotel-prices"
-        },
-        {
           "slug": "deepmine/booking-reviews-rust",
           "name": "Booking.com Reviews Scraper",
           "store_url": "https://apify.com/deepmine/booking-reviews-rust"
@@ -1600,11 +1428,6 @@
           "slug": "deepmine/tripadvisor-scraper-rust",
           "name": "Tripadvisor Scraper",
           "store_url": "https://apify.com/deepmine/tripadvisor-scraper-rust"
-        },
-        {
-          "slug": "deepmine/tripadvisor-attraction-reviews",
-          "name": "Tripadvisor Attraction Reviews",
-          "store_url": "https://apify.com/deepmine/tripadvisor-attraction-reviews"
         },
         {
           "slug": "deepmine/google-hotels-scraper",
@@ -1640,10 +1463,8 @@
           "deepmine/airbnb-listing-scraper",
           "deepmine/airbnb-reviews-scraper",
           "deepmine/booking-hotels-rust",
-          "deepmine/booking-hotel-prices",
           "deepmine/booking-reviews-rust",
           "deepmine/tripadvisor-scraper-rust",
-          "deepmine/tripadvisor-attraction-reviews",
           "deepmine/google-hotels-scraper",
           "deepmine/agoda-reviews-rust",
           "deepmine/tripcom-reviews-rust",
@@ -1718,7 +1539,7 @@
         },
         {
           "task": "Compare Booking.com whole-stay quotes",
-          "actor": "deepmine/booking-hotel-prices"
+          "actor": "deepmine/booking-hotels-rust"
         },
         {
           "task": "Read Tripadvisor place reviews",
