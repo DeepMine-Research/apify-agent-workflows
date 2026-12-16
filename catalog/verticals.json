@@ -471,11 +471,6 @@
           "slug": "deepmine/tiktok-email-scraper",
           "name": "TikTok Email Scraper",
           "store_url": "https://apify.com/deepmine/tiktok-email-scraper/input-schema"
-        },
-        {
-          "slug": "deepmine/tiktok-api",
-          "name": "TikTok API",
-          "store_url": "https://apify.com/deepmine/tiktok-api"
         }
       ],
       "mcp": {
@@ -1458,12 +1453,6 @@
           "slug": "deepmine/amazon-seller-contacts-scraper",
           "name": "Amazon Seller Contacts Scraper",
           "store_url": "https://apify.com/deepmine/amazon-seller-contacts-scraper"
-        },
-        {
-          "slug": "deepmine/amazon-reviews-scraper",
-          "name": "Amazon Reviews Scraper",
-          "store_url": null,
-          "requires_access": true
         }
       ],
       "mcp": {
@@ -1533,7 +1522,7 @@
           "vendor": "Axesso",
           "source": "axesso_data/amazon-reviews-scraper",
           "profile": "axesso-reviews",
-          "target": "deepmine/amazon-reviews-scraper",
+          "target": "deepmine/amazon-asin-scraper",
           "guide_url": "https://github.com/DeepMine-Research/amazon-ecommerce-workflows/blob/main/migrations/from-axesso.md"
         }
       ],

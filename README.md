@@ -78,7 +78,7 @@ Switching from Trudax, Clockworks, Compass, HarvestAPI, Junglee, Axesso, Maxcope
 | Harshmaur | Reddit | [Converter guide](https://github.com/DeepMine-Research/reddit-workflows/blob/main/migrations/from-harshmaur.md) |
 | Voyager | Real Estate & Travel | [Converter guide](https://github.com/DeepMine-Research/real-estate-travel-workflows/blob/main/migrations/airbnb-booking-travel.md#bookingcom) |
 
-The [catalog](catalog/verticals.json) lists each supported source, destination Actor, selector, and converter file. The Axesso review converter targets an Actor that requires separate access. The public ASIN Actor provides product-page review previews when available.
+The [catalog](catalog/verticals.json) lists each supported source, destination Actor, selector, and converter file. The Axesso review converter targets Amazon ASIN Scraper, which returns the reviews shown on each product page when Amazon displays them.
 
 ## n8n templates
 
