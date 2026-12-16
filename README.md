@@ -4,6 +4,71 @@ Ten workflow kits for collecting public web data with DeepMine Actors on Apify. 
 
 [Connect MCP](#connect-apify-mcp-in-60-seconds) · [Install the router skill](#install-the-agent-skill-in-60-seconds) · [Find a migration converter](#competitor-migrations) · [Import an n8n template](#n8n-templates)
 
+## Copy-paste quickstart
+
+<!-- price-sync: actor=deepmine/google-maps-scraper -->
+**Price, checked December 15, 2026:** [Google Maps Scraper](https://apify.com/deepmine/google-maps-scraper/input-schema) costs $0.07 on Free and $0.05 on Business per 1,000 places, with no start fee.
+
+Each snippet runs it by its permanent Actor ID, `tCSAxbHnQ5BBxJOFK`, which stays the same even if the Actor is renamed. `maxTotalChargeUsd` stops the run at $0.05, well above what this small test costs.
+
+Copy your `APIFY_TOKEN` from **Settings > API & Integrations** in Apify Console first.
+
+**Python** (`pip install "apify-client>=3"`)
+
+```python
+import os
+from decimal import Decimal
+
+from apify_client import ApifyClient
+
+client = ApifyClient(os.environ["APIFY_TOKEN"])
+run = client.actor("tCSAxbHnQ5BBxJOFK").call(  # Google Maps Scraper
+    run_input={
+        "searchStringsArray": ["coffee shops"],
+        "locationQuery": "Austin, TX",
+        "maxCrawledPlacesPerSearch": 10,
+    },
+    max_total_charge_usd=Decimal("0.05"),
+)
+for item in client.dataset(run.default_dataset_id).iterate_items():
+    print(item)
+```
+
+**Node.js or TypeScript** (`npm install apify-client`, save as `quickstart.mjs` or `quickstart.ts`)
+
+```typescript
+import { ApifyClient } from 'apify-client';
+
+const client = new ApifyClient({ token: process.env.APIFY_TOKEN });
+const run = await client.actor('tCSAxbHnQ5BBxJOFK').call( // Google Maps Scraper
+  {
+    searchStringsArray: ['coffee shops'],
+    locationQuery: 'Austin, TX',
+    maxCrawledPlacesPerSearch: 10,
+  },
+  { maxTotalChargeUsd: 0.05 },
+);
+const { items } = await client.dataset(run.defaultDatasetId).listItems();
+console.log(items);
+```
+
+**cURL** (waits for the run, then prints the dataset as JSON)
+
+```bash
+curl -sS -X POST "https://api.apify.com/v2/acts/tCSAxbHnQ5BBxJOFK/run-sync-get-dataset-items?maxTotalChargeUsd=0.05" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"searchStringsArray":["coffee shops"],"locationQuery":"Austin, TX","maxCrawledPlacesPerSearch":10}'
+```
+
+Ready inputs in [examples/presets](examples/presets), each checked against the Actor's input schema on December 15, 2026:
+
+- [`quickstart.json`](examples/presets/quickstart.json): the input above, 10 coffee shops in Austin.
+- [`dentist-leads-with-email.json`](examples/presets/dentist-leads-with-email.json): up to 50 Chicago dentists that publish an email address.
+- [`restaurant-reviews.json`](examples/presets/restaurant-reviews.json): 10 Boston restaurants with their 15 newest reviews each.
+
+The same ID is on the Actor's **API** tab in Apify Console. The name `deepmine/google-maps-scraper` works too (`deepmine~google-maps-scraper` in REST URLs).
+
 ## Choose a vertical
 
 | Vertical | Live Repo Link | Flagship Actors | Competitor Migrations Included | n8n Templates Included |
