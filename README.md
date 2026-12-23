@@ -1,13 +1,59 @@
 # Apify Agent Workflows
 
+## Switch from Compass, Apify or Clockworks in 10 seconds
+
+**From $0.05/1K places, all-in, $0 start, no login. 30x cheaper than the most used Google Maps scraper on Apify.** Across the nine jobs below the gap is 4x to 34x. For the first row, change one Actor ID and keep your input:
+
+```diff
+- run = client.actor("compass/crawler-google-places").call(run_input=run_input)
++ run = client.actor("deepmine/google-maps-scraper").call(run_input=run_input)
+```
+
+<!-- price-sync: ignore -->
+| Job | You use today | Preternix Actor | Starter | Business | Cheaper |
+| --- | --- | --- | ---: | ---: | ---: |
+| Google Maps places | `compass/crawler-google-places` | [`deepmine/google-maps-scraper`](https://apify.com/deepmine/google-maps-scraper/input-schema) | $3.00 to **$0.07** | $1.50 to **$0.05** | **30x** |
+| Instagram posts | `apify/instagram-scraper` | [`deepmine/instagram-scraper`](https://apify.com/deepmine/instagram-scraper/input) | $2.30 to **$0.08** | $1.50 to **$0.08** | **18x** |
+| TikTok videos | `clockworks/tiktok-scraper` | [`deepmine/tiktok-scraper`](https://apify.com/deepmine/tiktok-scraper/input-schema) | $3.00 to **$0.17** | $1.70 to **$0.15** | **11x** |
+| YouTube videos | `streamers/youtube-scraper` | [`deepmine/youtube-scraper`](https://apify.com/deepmine/youtube-scraper) | $3.00 to **$0.25** | $2.40 to **$0.19** | **11x** |
+| LinkedIn jobs | `curious_coder/linkedin-jobs-scraper` | [`deepmine/linkedin-jobs-search`](https://apify.com/deepmine/linkedin-jobs-search/input-schema) | $1.00 to **$0.055** | $1.00 to **$0.049** | **18x** |
+| Meta Ad Library ads | `apify/facebook-ads-scraper` | [`deepmine/meta-ad-library`](https://apify.com/deepmine/meta-ad-library/input-schema) | $5.00 to **$0.13** | $3.40 to **$0.10** | **34x** |
+| Reddit posts | `automation-lab/reddit-scraper` | [`deepmine/reddit-scraper`](https://apify.com/deepmine/reddit-scraper) | $1.00 to **$0.07** | $0.60 to **$0.05** | **12x** |
+| Amazon products | `junglee/Amazon-crawler` | [`deepmine/amazon-scraper`](https://apify.com/deepmine/amazon-scraper) | $4.00 to **$0.25** | $3.00 to **$0.19** | **15x** |
+| Airbnb stays | `tri_angle/airbnb-scraper` | [`deepmine/airbnb-scraper`](https://apify.com/deepmine/airbnb-scraper) | $2.00 to **$0.29** | $1.00 to **$0.22** | **4x** |
+
+USD per 1,000 results, Apify Store list prices checked December 22, 2026. "Cheaper" is the smallest gap over the Free, Starter, Scale and Business plans, rounded down. Start fees and add-ons of the other Actors are left out.
+
+**Input mapping, first row:** `searchStringsArray`, `locationQuery`, `maxCrawledPlacesPerSearch`, `startUrls`, `placeIds` and `maxReviews` keep their names. Website emails, phones, social links and every filter are in the price. Not offered: named employee leads and AI competitor analysis.
+
+What you pay on each plan, with a $0 start fee:
+
+| Preternix price per 1,000 | Free | Starter | Scale | Business |
+| --- | ---: | ---: | ---: | ---: |
+| `deepmine/google-maps-scraper` (places) | $0.07 | $0.07 | $0.06 | $0.05 |
+| `deepmine/instagram-scraper` (Instagram results) | $0.08 | $0.08 | $0.08 | $0.08 |
+| `deepmine/tiktok-scraper` (TikTok videos) | $0.17 | $0.17 | $0.16 | $0.15 |
+| `deepmine/youtube-scraper` (YouTube videos) | $0.25 | $0.25 | $0.22 | $0.19 |
+| `deepmine/linkedin-jobs-search` (LinkedIn jobs) | $0.055 | $0.055 | $0.052 | $0.049 |
+| `deepmine/meta-ad-library` (ads) | $0.13 | $0.13 | $0.11 | $0.10 |
+| `deepmine/reddit-scraper` (Reddit results) | $0.07 | $0.07 | $0.06 | $0.05 |
+| `deepmine/amazon-scraper` (Amazon products) | $0.25 | $0.25 | $0.22 | $0.19 |
+| `deepmine/airbnb-scraper` (Airbnb listings) | $0.34 | $0.29 | $0.25 | $0.22 |
+
+You need an Apify account and token to run the Actors. The other rows can use different field names, so check the [converter guides](#competitor-migrations) before you switch them.
+
+**Ready to import:** n8n, Make and MCP files for the first eight jobs are at https://github.com/Preternix/apify-n8n-templates. Switch guides are at https://preternix.com/switch/ and all templates at https://preternix.com/templates/ on our site.
+
 Ten workflow kits for collecting public web data with DeepMine Actors on Apify. Pick a kit to monitor a brand, find business leads, compare ads or products, track listings, or build a knowledge base with source links.
 
 [Connect MCP](#connect-apify-mcp-in-60-seconds) · [Install the router skill](#install-the-agent-skill-in-60-seconds) · [Find a migration converter](#competitor-migrations) · [Import an n8n template](#n8n-templates)
 
+> **Running 100k+ rows a month?** Email enterprise@preternix.com for a free 1,000-row side-by-side test and a Business plan cost projection.
+
 ## Copy-paste quickstart
 
 <!-- price-sync: actor=deepmine/google-maps-scraper -->
-**Price, checked December 15, 2026:** [Google Maps Scraper](https://apify.com/deepmine/google-maps-scraper/input-schema) costs $0.07 on Free and $0.05 on Business per 1,000 places, with no start fee.
+**Price, checked December 22, 2026:** [Google Maps Scraper](https://apify.com/deepmine/google-maps-scraper/input-schema) costs $0.07 on Free and $0.05 on Business per 1,000 places, with no start fee.
 
 Each snippet runs it by its permanent Actor ID, `tCSAxbHnQ5BBxJOFK`, which stays the same even if the Actor is renamed. `maxTotalChargeUsd` stops the run at $0.05, well above what this small test costs.
 
