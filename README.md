@@ -22,7 +22,7 @@
 | Amazon products | `junglee/Amazon-crawler` | [`deepmine/amazon-scraper`](https://apify.com/deepmine/amazon-scraper) | $4.00 to **$0.25** | $3.00 to **$0.19** | **15x** |
 | Airbnb stays | `tri_angle/airbnb-scraper` | [`deepmine/airbnb-scraper`](https://apify.com/deepmine/airbnb-scraper) | $2.00 to **$0.29** | $1.00 to **$0.22** | **4x** |
 
-USD per 1,000 results, Apify Store list prices checked December 22, 2026. "Cheaper" is the smallest gap over the Free, Starter, Scale and Business plans, rounded down. Start fees and add-ons of the other Actors are left out.
+USD per 1,000 results, Apify Store list prices checked December 24, 2026. "Cheaper" is the smallest gap over the Free, Starter, Scale and Business plans, rounded down. Start fees and add-ons of the other Actors are left out.
 
 **Input mapping, first row:** `searchStringsArray`, `locationQuery`, `maxCrawledPlacesPerSearch`, `startUrls`, `placeIds` and `maxReviews` keep their names. Website emails, phones, social links and every filter are in the price. Not offered: named employee leads and AI competitor analysis.
 
@@ -50,10 +50,33 @@ Ten workflow kits for collecting public web data with DeepMine Actors on Apify. 
 
 > **Running 100k+ rows a month?** Email enterprise@preternix.com for a free 1,000-row side-by-side test and a Business plan cost projection.
 
+### Switch from Streamers, HarvestAPI, Valig or Lergassy in 10 seconds
+
+Change the Actor ID the same way. The last column says what happens to a saved input.
+
+<!-- price-sync: ignore -->
+| Job | You use today | Change to | Starter | Business | Cheaper | Your input |
+| --- | --- | --- | ---: | ---: | ---: | --- |
+| Google Maps reviews | `compass/Google-Maps-Reviews-Scraper` | `deepmine/google-maps-reviews-scraper` | $0.45 to **$0.035** | $0.30 to **$0.025** | **12x** | All 9 input fields keep their names |
+| TikTok followers and following | `clockworks/tiktok-followers-scraper` | `deepmine/tiktok-followers-scraper` | $1.00 to **$0.12** | $1.00 to **$0.09** | **8x** | `profiles`, `maxFollowersPerProfile` and `maxFollowingPerProfile` are read as they are |
+| TikTok videos by sound | `clockworks/tiktok-sound-scraper` | `deepmine/tiktok-sound-videos` | $4.00 to **$0.12** | $2.00 to **$0.09** | **22x** | Paste music links or sound IDs into `sounds` |
+| YouTube Shorts by channel | `streamers/youtube-shorts-scraper` | `deepmine/youtube-shorts-scraper` | $3.00 to **$0.13** | $2.40 to **$0.10** | **22x** | `channels`, `maxResultsShorts` and `oldestPostDate` keep their names |
+| LinkedIn profiles by link | `harvestapi/linkedin-profile-scraper` | `deepmine/linkedin-profile-scraper` | $4.00 to **$0.29** | $3.20 to **$0.29** | **11x** | `queries`, `urls` and `publicIdentifiers` are read as they are |
+| LinkedIn companies | `harvestapi/linkedin-company` | `deepmine/linkedin-company-scraper` | $4.00 to **$0.25** | $2.50 to **$0.20** | **12x** | `companies` keeps its name |
+| LinkedIn company posts | `harvestapi/linkedin-company-posts` | `deepmine/linkedin-company-posts` | $2.00 to **$0.35** | $1.50 to **$0.25** | **5x** | `targetUrls`, `maxPosts` and `postedLimit` are read as they are |
+| LinkedIn jobs by keyword | `valig/linkedin-jobs-scraper` | `deepmine/linkedin-jobs-search` | $0.36 to **$0.055** | $0.28 to **$0.049** | **5x** | `keywords`, `location`, `datePosted`, `companyName`, `limit` and 7 more are read as they are |
+| YouTube comments | `lergassy/youtube-comments-scraper` | `deepmine/youtube-comments-scraper` | $0.45 to **$0.10** | $0.35 to **$0.06** | **4x** | Use our field names: `startUrls` and `maxComments` |
+| LinkedIn profiles | `lergassy/linkedin-profile-scraper` | `deepmine/linkedin-profile-scraper` | $3.00 to **$0.29** | $3.00 to **$0.29** | **10x** | `profileUrls` keeps its name |
+| TikTok followers and following | `harshmaur/tiktok-scraper` | `deepmine/tiktok-followers-scraper` | $0.194 to **$0.12** | $0.18 to **$0.09** | **1.6x** | `profiles`, `maxFollowersPerProfile` and `maxFollowingPerProfile` are read as they are |
+| Reddit posts, comments and search | `harshmaur/reddit-scraper` | `deepmine/reddit-scraper` | $1.80 to **$0.07** | $1.50 to **$0.05** | **25x** | `searchTerms`, `subredditUrls`, `maxPostsCount` and `crawlCommentsPerPost` are read as they are |
+| LinkedIn company profiles, lowest price | `scrapeverse/linkedin-company-profile-scraper` | `deepmine/linkedin-company-scraper` | $1.20 to **$0.25** | $1.20 to **$0.20** | **4x** | Put your links in `companies` |
+
+USD per 1,000 results, Apify Store list prices checked December 24, 2026. "Cheaper" is the smallest gap over the Free, Starter, Scale and Business plans, rounded down. Start fees and add-ons of the other Actors are left out. From January 7, 2027, the Apify Store record of `harshmaur/tiktok-scraper` shows $0.25 on Free, $0.24 on Starter, $0.24 on Scale and $0.23 on Business per 1,000 accounts. Compare a small run with the columns your code reads before you move a schedule.
+
 ## Copy-paste quickstart
 
 <!-- price-sync: actor=deepmine/google-maps-scraper -->
-**Price, checked December 22, 2026:** [Google Maps Scraper](https://apify.com/deepmine/google-maps-scraper/input-schema) costs $0.07 on Free and $0.05 on Business per 1,000 places, with no start fee.
+**Price, checked December 24, 2026:** [Google Maps Scraper](https://apify.com/deepmine/google-maps-scraper/input-schema) costs $0.07 on Free and $0.05 on Business per 1,000 places, with no start fee.
 
 Each snippet runs it by its permanent Actor ID, `tCSAxbHnQ5BBxJOFK`, which stays the same even if the Actor is renamed. `maxTotalChargeUsd` stops the run at $0.05, well above what this small test costs.
 
@@ -82,7 +105,7 @@ for item in client.dataset(run["defaultDatasetId"]).iterate_items():
     print(item)
 ```
 
-**Node.js or TypeScript** (`npm install apify-client`, save as `quickstart.mjs` or `quickstart.ts`)
+**Node.js or TypeScript** (`npm install apify-client`, save as `quickstart.mjs` or `quickstart.mts`)
 
 ```typescript
 import { ApifyClient } from 'apify-client';
@@ -109,7 +132,70 @@ curl -sS -X POST "https://api.apify.com/v2/acts/tCSAxbHnQ5BBxJOFK/run-sync-get-d
   -d '{"searchStringsArray":["coffee shops"],"locationQuery":"Austin, TX","maxCrawledPlacesPerSearch":10}'
 ```
 
-Ready inputs in [examples/presets](examples/presets), each checked against the Actor's input schema on December 15, 2026:
+**n8n** (copy the block, click the canvas, press Ctrl+V)
+
+```json
+{
+  "nodes": [
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/tCSAxbHnQ5BBxJOFK/run-sync-get-dataset-items?maxTotalChargeUsd=0.05",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpBearerAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"searchStringsArray\":[\"coffee shops\"],\"locationQuery\":\"Austin, TX\",\"maxCrawledPlacesPerSearch\":10}",
+        "options": {
+          "timeout": 310000
+        }
+      },
+      "id": "57b65b78-d890-5f49-ab08-9c5c608d3f02",
+      "name": "Google Maps Scraper",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        0,
+        0
+      ]
+    }
+  ],
+  "connections": {}
+}
+```
+
+Open the node and create a **Bearer Auth** credential with your Apify token. Every result row becomes one n8n item.
+
+**Make** (add the **HTTP** app, module **Make a request**)
+
+| Setting | Value |
+| --- | --- |
+| URL | `https://api.apify.com/v2/acts/tCSAxbHnQ5BBxJOFK/run-sync-get-dataset-items?maxTotalChargeUsd=0.05` |
+| Method | `POST` |
+| Header | Name `Authorization`, value `Bearer YOUR_APIFY_TOKEN` |
+| Body type | `Raw`, content type `JSON (application/json)` |
+| Request content | `{"searchStringsArray":["coffee shops"],"locationQuery":"Austin, TX","maxCrawledPlacesPerSearch":10}` |
+| Parse response | `Yes` |
+| Timeout | `300` |
+
+Add an **Iterator** on `Data` to get one bundle per row. The n8n node and the Make module wait up to 5 minutes. For longer runs, start the run with `/runs` and read its dataset when it has finished.
+
+**Claude, Cursor and other MCP clients** (sign in to Apify when asked)
+
+```json
+{
+  "mcpServers": {
+    "apify-google-maps-scraper": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?tools=call-actor,deepmine/google-maps-scraper"
+    }
+  }
+}
+```
+
+`call-actor` is the tool that accepts a spend cap, so ask your assistant to cap the run at $0.05.
+
+Ready inputs in [examples/presets](examples/presets), each checked against the Actor's input schema on December 24, 2026:
 
 - [`quickstart.json`](examples/presets/quickstart.json): the input above, 10 coffee shops in Austin.
 - [`dentist-leads-with-email.json`](examples/presets/dentist-leads-with-email.json): up to 50 Chicago dentists that publish an email address.
